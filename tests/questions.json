@@ -1,0 +1,426 @@
+[
+  {
+    "type": "fact",
+    "question": "How often do employees need to complete security training under the GitLab Vendor Security Addendum?",
+    "page": "finance/procurement/vendor-guidelines/vendor-security-addendum.md",
+    "quote": "Annual security training for employees, security training upon hire",
+    "answer": "Employees must complete security training annually and when they are hired."
+  },
+  {
+    "type": "fact",
+    "question": "I'm an Australia-based Infrastructure engineer on call for 24 hours—how much time off in lieu do I get?",
+    "page": "total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md",
+    "quote": "**24-hour shift:** 3 days time in lieu",
+    "answer": "You receive 3 days of time in lieu for a 24-hour on-call shift."
+  },
+  {
+    "type": "fact",
+    "question": "How much notice do I need to give my manager before taking 3 days of PTO at GitLab Canada?",
+    "page": "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+    "quote": "Coordinate with manager at least twice as many days in advance as total days requested",
+    "answer": "You should give your manager at least 6 business days’ notice for 3 days of PTO."
+  },
+  {
+    "type": "fact",
+    "question": "Who is accountable for the quarterly earnings process?",
+    "page": "finance/investor-relations.md",
+    "quote": "The DRI for this project is the CFO; each work-stream has functional DRIs.",
+    "answer": "The CFO is the directly responsible individual for the quarterly earnings process."
+  },
+  {
+    "type": "fact",
+    "question": "I received a vendor trial agreement with no cost—what request workflow should I use?",
+    "page": "finance/procurement/trial-agreement.md",
+    "quote": "open a ZIP request selecting a Request a Demo/Trial ($0 Contracts) workflow",
+    "answer": "Open a ZIP request and select the Request a Demo/Trial ($0 Contracts) workflow."
+  },
+  {
+    "type": "fact",
+    "question": "How much of my performance assessment is based on GitLab competencies?",
+    "page": "people-group/talent-assessment.md",
+    "quote": "Performance against these competencies should be weighted at 40%.",
+    "answer": "GitLab competencies should account for 40% of the performance assessment."
+  },
+  {
+    "type": "fact",
+    "question": "What should I explain in the business justification section of a promotion case?",
+    "page": "people-group/promotion-document-style-guide.md",
+    "quote": "Business Justification should describe how the person's role will change if promoted, and what that means for the business.",
+    "answer": "Explain how the person’s role will change after promotion and the resulting impact on the business."
+  },
+  {
+    "type": "fact",
+    "question": "How can I contact the IT End User Services team by email?",
+    "page": "it/_index.md",
+    "quote": "via our email address it-help@gitlab.com",
+    "answer": "You can contact the IT End User Services team at it-help@gitlab.com."
+  },
+  {
+    "type": "fact",
+    "question": "For GitLab France S.A.S., what must I include with every meeting invite?",
+    "page": "people-policies/france-sas/right-to-disconnect-charter.md",
+    "quote": "Toutes les réunions doivent avoir un ordre du jour lié à l'invitation",
+    "answer": "Every meeting must include an agenda attached or linked to the invitation."
+  },
+  {
+    "type": "fact",
+    "question": "Do JiHu validation pipelines have to pass before I can merge my merge request?",
+    "page": "finance/jihu-support/jihu-validation-pipelines.md",
+    "quote": "Those pipelines are currently allowed to fail, and they should not block any merge requests from being merged.",
+    "answer": "No, JiHu validation pipelines are currently allowed to fail and should not prevent a merge request from being merged."
+  },
+  {
+    "type": "fact",
+    "question": "How much does GitLab contribute to the UK pension plan?",
+    "page": "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+    "quote": "GitLab contributes 4% of your basic salary",
+    "answer": "GitLab contributes 4% of your basic salary to the UK pension plan."
+  },
+  {
+    "type": "fact",
+    "question": "What can I use GitLab’s Flexible PTO for?",
+    "page": "people-group/time-off-and-absence/time-off-types.md",
+    "quote": "using PTO to fulfill personal obligations, rest or recharge, enjoy a vacation, or spend time with family and friends.",
+    "answer": "You can use GitLab’s Flexible PTO for personal obligations, rest or recharging, vacations, and time with family and friends."
+  },
+  {
+    "type": "fact",
+    "question": "Before I leave GitLab.com, where can I see the scheduled pipelines that I own so I can transfer them?",
+    "page": "people-group/offboarding/faq.md",
+    "quote": "You can find the scheduled pipelines you own by going to your Profile > Settings > Account > Scheduled pipelines you own",
+    "answer": "Go to Profile > Settings > Account > Scheduled pipelines you own to view the scheduled pipelines you own."
+  },
+  {
+    "type": "fact",
+    "question": "Who is expected to lead the meetings in a GitLab mentorship?",
+    "page": "people-group/learning-and-development/mentor/_index.md",
+    "quote": "Mentees will drive the meetings.",
+    "answer": "Mentees are expected to drive the mentorship meetings."
+  },
+  {
+    "type": "fact",
+    "question": "What’s the Chubb policy number I need when filing a claim for medical expenses I already paid on a business trip?",
+    "page": "finance/travel/_index.md",
+    "quote": "The Policy number for Chubb is: ADD N11151796",
+    "answer": "The Chubb policy number is ADD N11151796."
+  },
+  {
+    "type": "fact",
+    "question": "How do we calculate forecasted ending headcount for the next quarter?",
+    "page": "finance/financial-planning-and-analysis/headcount-metrics-and-processes.md",
+    "quote": "Begin with Ending Headcount from previous period",
+    "answer": "Start with the previous period’s ending headcount, add planned starts and attrition backfills, then subtract attrition and internal hires."
+  },
+  {
+    "type": "fact",
+    "question": "Can I resend a Virtual Card to a different supplier email if the original address was wrong?",
+    "page": "finance/accounts-payable/coupa-virtual-card-guide-for-accounts-payable.md",
+    "quote": "Once the Virtual Card has been issued, it can't be resent to another email address.",
+    "answer": "No, once a Virtual Card has been issued, it cannot be resent to a different email address."
+  },
+  {
+    "type": "fact",
+    "question": "Who should I email to return my laptop when I leave GitLab?",
+    "page": "people-group/offboarding/_index.md",
+    "quote": "To return your laptop to GitLab, please contact `gitlab-laptop-recovery@gitlab.com` immediately upon offboarding.",
+    "answer": "Email gitlab-laptop-recovery@gitlab.com immediately upon offboarding to return your laptop."
+  },
+  {
+    "type": "fact",
+    "question": "If I witness bullying or harassment, who should I report it to?",
+    "page": "people-group/anti-harassment.md",
+    "quote": "Reporting promptly to their manager or the People Business Partner any incident of bullying or harassment witnessed by them.",
+    "answer": "Report any bullying or harassment you witness promptly to your manager or the People Business Partner."
+  },
+  {
+    "type": "fact",
+    "question": "How closely does my role need to match a Radford job description for GitLab benchmarking?",
+    "page": "total-rewards/compensation/_index.md",
+    "quote": "Roles should align with at least 70-75% of Radford's job content.",
+    "answer": "A GitLab role should align with at least 70–75% of the relevant Radford job content."
+  },
+  {
+    "type": "fact",
+    "question": "What GitLab handle should I use to notify the whole People Operations team?",
+    "page": "people-group/people-ops-tech-analytics/_index.md",
+    "quote": "@gl-people-ops-team - this notifies the entire People Operations team",
+    "answer": "Use @gl-people-ops-team to notify the entire People Operations team."
+  },
+  {
+    "type": "fact",
+    "question": "I’m a Dirigente employee in Italy—who should I check with for the latest benefit details?",
+    "page": "total-rewards/benefits/general-and-entity-benefits/papaya-global-benefits.md",
+    "quote": "team members hired under this classification should always check with Papaya first for the most up-to-date information",
+    "answer": "You should check with Papaya Global first for the most up-to-date benefit information."
+  },
+  {
+    "type": "fact",
+    "question": "As a DRI, do I need to get input from every relevant team before making a decision?",
+    "page": "people-group/directly-responsible-individuals.md",
+    "quote": "DRIs must consult with all relevant teams and stakeholders",
+    "answer": "Yes, DRIs must consult with all relevant teams and stakeholders before making decisions."
+  },
+  {
+    "type": "fact",
+    "question": "If I want to promote someone but there’s no open role, do I need to post the vacancy?",
+    "page": "people-group/promotions-transfers.md",
+    "quote": "if there is no vacancy posting, one must be created and shared on the `#new-vacancies` Slack channel",
+    "answer": "Yes, if there is no vacancy posting, create one and share it in the #new-vacancies Slack channel so everyone can apply and be considered."
+  },
+  {
+    "type": "fact",
+    "question": "When does my life and disability coverage start as a GitLab France S.A.S. employee?",
+    "page": "total-rewards/benefits/general-and-entity-benefits/france-sas.md",
+    "quote": "Coverage effective from your hire date (90-day waiting period)",
+    "answer": "Your coverage is effective from your hire date, subject to a 90-day waiting period."
+  },
+  {
+    "type": "fact",
+    "question": "What do I need to do to keep company data secure when working remotely for GitLab France S.A.S.?",
+    "page": "people-policies/france-sas/remote-work-charter.md",
+    "quote": "à ne transmettre aucune information à des tiers et à verrouiller l'accès de son matériel informatique",
+    "answer": "You must not share information with third parties and must lock access to your computer so only you can use it."
+  },
+  {
+    "type": "fact",
+    "question": "If I’m worried about a candidate’s work authorization, when can I ask for their visa type and expiry date?",
+    "page": "people-group/visas.md",
+    "quote": "we are required to wait until after the candidate has accepted a job offer to ask for further details about their visa type and expiration date.",
+    "answer": "You must wait until after the candidate has accepted a job offer before asking for their visa type and expiration date."
+  },
+  {
+    "type": "fact",
+    "question": "What skills does GitLab’s Elevate program help managers develop?",
+    "page": "people-group/learning-and-development/elevate-programs/elevate/_index.md",
+    "quote": "focused on understanding leadership competencies, building emotional intelligence, giving and receiving great feedback, coaching, and recognizing unconscious bias.",
+    "answer": "Elevate helps GitLab managers develop leadership competencies, emotional intelligence, feedback, coaching, and unconscious-bias recognition skills."
+  },
+  {
+    "type": "fact",
+    "question": "If my JiHu change includes both code and PostgreSQL migrations and I’m sending everything upstream, which contribution process should I use?",
+    "page": "finance/jihu-support/jihu-database-change-process.md",
+    "quote": "For changes that are going to be fully upstreamed including code changes, we follow the regular GitLab contribution workflow",
+    "answer": "Use the regular GitLab contribution workflow."
+  },
+  {
+    "type": "fact",
+    "question": "I just joined GitLab US—how long do I have to enroll in benefits?",
+    "page": "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
+    "quote": "You have **30 days from your start date** to sign up for benefits through PlanSource",
+    "answer": "You have 30 days from your start date to enroll in benefits through PlanSource."
+  },
+  {
+    "type": "fact",
+    "question": "How many people need to respond before a manager can see Culture Amp survey results?",
+    "page": "people-group/engagement.md",
+    "quote": "only managers with >5 respondents will be able to view quantitative results",
+    "answer": "Managers can view quantitative results only when there are more than five respondents."
+  },
+  {
+    "type": "fact",
+    "question": "Does transitioning always mean getting medical treatment or surgery?",
+    "page": "people-group/orientation-identity.md",
+    "quote": "not everyone who transitions chooses to change their body",
+    "answer": "No, transitioning does not always involve medical treatment or surgery, as some people do not choose to change their body."
+  },
+  {
+    "type": "fact",
+    "question": "How do I contact Coupa Support if I need help with the Supplier Portal?",
+    "page": "finance/procurement/coupa-faq.md",
+    "quote": "Suppliers can also email Coupa Support Team (supplier@coupa.com).",
+    "answer": "You can email the Coupa Support Team at supplier@coupa.com."
+  },
+  {
+    "type": "fact",
+    "question": "If I add personal days to a business trip, will the company pay for those extra days?",
+    "page": "finance/travel/sponsored.md",
+    "quote": "It is OK to stay longer on your trip. However, the extra days will not be covered by the company or customer.",
+    "answer": "No, you may extend your trip, but the company or customer will not cover the extra days."
+  },
+  {
+    "type": "fact",
+    "question": "Can the mutual NDA be changed without both parties signing something?",
+    "page": "finance/procurement/vendor-guidelines/mutual-non-disclosure-agreement.md",
+    "quote": "It shall not be modified except by a written agreement agreed to and signed by both parties or other mutually agreed method.",
+    "answer": "No, the mutual NDA can only be modified through a written agreement signed by both parties or another mutually agreed method."
+  },
+  {
+    "type": "fact",
+    "question": "For the Finance Mentorship Program, how many development goals do I need to bring to my mentor?",
+    "page": "finance/growth-and-development/mentorship.md",
+    "quote": "Mentees identify, at minimum, one development goal that they'd like to discuss with their mentor.",
+    "answer": "You need to identify at least one development goal to discuss with your mentor."
+  },
+  {
+    "type": "fact",
+    "question": "When should I expect the email to set up my E-Trade account?",
+    "page": "people-group/general-onboarding/tanewki-tips.md",
+    "quote": "After the board approves your grant, you'll receive an email to create your E-Trade account.",
+    "answer": "You will receive an email to create your E-Trade account after the board approves your grant."
+  },
+  {
+    "type": "fact",
+    "question": "How long should I plan for a virtual instructor-led training session?",
+    "page": "people-group/learning-and-development/_index.md",
+    "quote": "Virtual Instructor-Led Training (VILT) | Training that is delivered in a virtual environment (i.e. training in Zoom)| 1 to 3 hours",
+    "answer": "A virtual instructor-led training (VILT) session typically lasts 1 to 3 hours."
+  },
+  {
+    "type": "fact",
+    "question": "Who is responsible for making sure I get support and training if I’m doing a part-time internship with another team?",
+    "page": "people-group/learning-and-development/internship-for-learning.md",
+    "quote": "it's on the manager of that team to ensure that the person has the support and training they need",
+    "answer": "The manager of the team you are working with is responsible for ensuring you have the support and training you need."
+  },
+  {
+    "type": "fact",
+    "question": "Where should I look for the rules on submitting home office equipment expenses and choosing the right Navan category?",
+    "page": "finance/procurement/office-equipment-supplies.md",
+    "quote": "please refer to the Global Travel and Expenses handbook page's \"Equipment\" section.",
+    "answer": "Refer to the \"Equipment\" section of the Global Travel and Expenses handbook page."
+  },
+  {
+    "type": "fact",
+    "question": "What kinds of situations qualify for a US leave of absence at GitLab?",
+    "page": "people-policies/leave-of-absence/us.md",
+    "quote": "care for themselves as they recover from a serious health condition, care for a family member recovering from a serious health condition, or to bond",
+    "answer": "A US leave of absence may be used for your own or a family member’s serious health condition, or to bond with a newborn or newly adopted child."
+  },
+  {
+    "type": "fact",
+    "question": "What is the yearly maximum amount of ecocheques for GitLab BV employees in Belgium?",
+    "page": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md",
+    "quote": "Maximum €250 annually (prorated by start date)",
+    "answer": "GitLab BV employees in Belgium can receive up to €250 in ecocheques per year, prorated based on their start date."
+  },
+  {
+    "type": "fact",
+    "question": "How do I get a charitable donation under $5,000 paid?",
+    "page": "finance/procurement/charitable-contributions.md",
+    "quote": "If the donation is <$5,000, please contact AP@gitlab.com to process payment as an exception to the PO process.",
+    "answer": "For a charitable donation under $5,000, contact AP@gitlab.com to process the payment as an exception to the PO process."
+  },
+  {
+    "type": "fact",
+    "question": "When setting up GitLab access for an external consultant, do I need to add an end date?",
+    "page": "finance/procurement/consultants.md",
+    "quote": "please be sure to set an expiry date for this access which is aligned to the length of engagement.",
+    "answer": "Yes, GitLab repository access for an External Consultant must have an expiry date aligned with their engagement length."
+  },
+  {
+    "type": "fact",
+    "question": "In the UAE, until what age can I get the child education allowance?",
+    "page": "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+    "quote": "Available for up to 3 children aged 18 and under",
+    "answer": "The UAE child education allowance is available for up to three children who are 18 or younger."
+  },
+  {
+    "type": "fact",
+    "question": "Can individual contributors get a Hone license, or is it only for managers?",
+    "page": "people-group/learning-and-development/hone.md",
+    "quote": "interested ICs may also request a license, which will be made available if capacity allows.",
+    "answer": "Individual contributors may request a Hone license, and it will be provided if capacity allows."
+  },
+  {
+    "type": "fact",
+    "question": "What needs to happen before I can merge a merge request labeled as a JiHu contribution?",
+    "page": "finance/jihu-support/jihu-security-review-process.md",
+    "quote": "AppSec approves with MR approval and ~sec-planning::complete",
+    "answer": "Before merging, AppSec must approve the merge request and apply the ~sec-planning::complete label."
+  },
+  {
+    "type": "fact",
+    "question": "I was tagged on a JiHu upstream contribution issue—what should I check before it moves to implementation?",
+    "page": "finance/jihu-support/_index.md",
+    "quote": "reviews whether that issue already has a clear proposal that does not conflict with our Pajamas guidelines, the Product principles or planned work of their team",
+    "answer": "Check that the issue has a clear proposal and that it does not conflict with Pajamas guidelines, Product principles, or your team’s planned work."
+  },
+  {
+    "type": "fact",
+    "question": "What’s the difference between time off and leave at GitLab?",
+    "page": "people-group/time-off-and-absence/_index.md",
+    "quote": "\"Time off\" (also called annual leave, holiday, or vacation in some regions) refers to shorter absences like vacation days, sick days, and public holidays",
+    "answer": "At GitLab, time off covers shorter absences such as vacation, sick days, and public holidays, while leave is for longer approved absences tied to specific circumstances like parental or medical leave."
+  },
+  {
+    "type": "fact",
+    "question": "Where can I see the total merit budget for my team, including budgets from managers who report to me?",
+    "page": "total-rewards/compensation/compensation-review-cycle/_index.md",
+    "quote": "you will see your overall budget including any budget that rolls up into you in the Organization Summary screen.",
+    "answer": "You can see your total merit budget, including rolled-up budgets, on the Organization Summary screen."
+  },
+  {
+    "type": "fact",
+    "question": "I just had a baby—do I need to do anything to get the GitLab new parent gift?",
+    "page": "people-group/celebrations.md",
+    "quote": "There is no action required by the team member or their manager.",
+    "answer": "No, neither you nor your manager needs to take any action to receive the new parent swag bundle."
+  },
+  {
+    "type": "fact",
+    "question": "As a GitLab GK employee in Japan, how long can I carry unused annual leave forward?",
+    "page": "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md",
+    "quote": "Unused leave carries over up to two years.",
+    "answer": "You can carry unused annual leave forward for up to two years."
+  },
+  {
+    "type": "country",
+    "question": "Can I carry unused annual leave over to next year?"
+  },
+  {
+    "type": "country",
+    "question": "How much life insurance cover do I get?"
+  },
+  {
+    "type": "country",
+    "question": "How much does the company pay into my pension?"
+  },
+  {
+    "type": "country",
+    "question": "How long is my probation period?"
+  },
+  {
+    "type": "country",
+    "question": "How much are the meal vouchers worth?"
+  },
+  {
+    "type": "absent",
+    "question": "Is there a dress code for video calls with customers?"
+  },
+  {
+    "type": "absent",
+    "question": "Does GitLab offer a four-day work week?"
+  },
+  {
+    "type": "absent",
+    "question": "How much is the signing bonus for new engineers?"
+  },
+  {
+    "type": "absent",
+    "question": "How much does GitLab pay into the pension for employees in Norway?"
+  },
+  {
+    "type": "absent",
+    "question": "What does the cafeteria at the Bengaluru office serve on Fridays?"
+  },
+  {
+    "type": "absent",
+    "question": "How do I connect my laptop to the office printer?"
+  },
+  {
+    "type": "absent",
+    "question": "How do I reset my SAP password?"
+  },
+  {
+    "type": "absent",
+    "question": "What was GitLab's share price at the end of last year?"
+  },
+  {
+    "type": "absent",
+    "question": "Who won the employee hackathon last year?"
+  },
+  {
+    "type": "absent",
+    "question": "How many extra public holidays do employees in Norway get at Christmas?"
+  }
+]

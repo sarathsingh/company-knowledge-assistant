@@ -1,0 +1,3380 @@
+{
+  "search": [
+    {
+      "method": "equal pieces, meaning only (basic RAG)",
+      "answer_in_top_6": 44,
+      "answer_first": 28,
+      "questions": 52,
+      "mean_reciprocal_rank": 0.645,
+      "median_seconds": 0.378,
+      "missed": [
+        "For GitLab France S.A.S., what must I include with every meeting invite?",
+        "Who is expected to lead the meetings in a GitLab mentorship?",
+        "What GitLab handle should I use to notify the whole People Operations team?",
+        "If I want to promote someone but there’s no open role, do I need to post the vacancy?",
+        "What do I need to do to keep company data secure when working remotely for GitLab France S.A.S.?",
+        "How many people need to respond before a manager can see Culture Amp survey results?",
+        "What needs to happen before I can merge a merge request labeled as a JiHu contribution?",
+        "I was tagged on a JiHu upstream contribution issue—what should I check before it moves to implementation?"
+      ]
+    },
+    {
+      "method": "split by heading, meaning only",
+      "answer_in_top_6": 47,
+      "answer_first": 35,
+      "questions": 52,
+      "mean_reciprocal_rank": 0.769,
+      "median_seconds": 0.404,
+      "missed": [
+        "Who is expected to lead the meetings in a GitLab mentorship?",
+        "What GitLab handle should I use to notify the whole People Operations team?",
+        "Can individual contributors get a Hone license, or is it only for managers?",
+        "What needs to happen before I can merge a merge request labeled as a JiHu contribution?",
+        "I was tagged on a JiHu upstream contribution issue—what should I check before it moves to implementation?"
+      ]
+    },
+    {
+      "method": "split by heading, words only",
+      "answer_in_top_6": 48,
+      "answer_first": 29,
+      "questions": 52,
+      "mean_reciprocal_rank": 0.688,
+      "median_seconds": 0.002,
+      "missed": [
+        "Who is accountable for the quarterly earnings process?",
+        "What do I need to do to keep company data secure when working remotely for GitLab France S.A.S.?",
+        "I just joined GitLab US—how long do I have to enroll in benefits?",
+        "What kinds of situations qualify for a US leave of absence at GitLab?"
+      ]
+    },
+    {
+      "method": "split by heading, both",
+      "answer_in_top_6": 49,
+      "answer_first": 38,
+      "questions": 52,
+      "mean_reciprocal_rank": 0.816,
+      "median_seconds": 0.405,
+      "missed": [
+        "What do I need to do to keep company data secure when working remotely for GitLab France S.A.S.?",
+        "I just joined GitLab US—how long do I have to enroll in benefits?",
+        "I was tagged on a JiHu upstream contribution issue—what should I check before it moves to implementation?"
+      ]
+    },
+    {
+      "method": "split by heading, both, AI re-ranks",
+      "answer_in_top_6": 51,
+      "answer_first": 48,
+      "questions": 52,
+      "mean_reciprocal_rank": 0.952,
+      "median_seconds": 1.686,
+      "missed": [
+        "What do I need to do to keep company data secure when working remotely for GitLab France S.A.S.?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "method": "basic RAG",
+      "fact": "45 of 52",
+      "country": "5 of 5",
+      "absent": "10 of 10",
+      "wrong_but_answered": 6,
+      "retried": 1,
+      "replies_with_unproven_quotes": 0,
+      "median_seconds": 2.04,
+      "cost_usd_per_100": 0.033,
+      "details": [
+        {
+          "type": "fact",
+          "question": "How often do employees need to complete security training under the GitLab Vendor Security Addendum?",
+          "passed": true,
+          "reason": "The reply correctly states that employees must complete security training annually and upon hire, matching the source; the supplemental-training detail does not contradict it.",
+          "status": "answered",
+          "reply": "Employees must complete security training annually and upon hire. Supplemental training is also required as appropriate. [1]",
+          "expected": "Employees must complete security training annually and when they are hired.",
+          "sources": [
+            "GitLab Vendor Security Addendum"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000291,
+          "seconds": 2.18
+        },
+        {
+          "type": "fact",
+          "question": "I'm an Australia-based Infrastructure engineer on call for 24 hours—how much time off in lieu do I get?",
+          "passed": true,
+          "reason": "The reply correctly states that an Australia-based Infrastructure engineer receives 3 days of time off in lieu for a 24-hour on-call shift, matching the reference answer.",
+          "status": "answered",
+          "reply": "As an Australia-based Infrastructure engineer, you’re eligible for 3 days of time off in lieu for a 24-hour on-call shift. The full shift counts, not just time spent actively working. [1]",
+          "expected": "You receive 3 days of time in lieu for a 24-hour on-call shift.",
+          "sources": [
+            "PTY LTD Benefits"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000355,
+          "seconds": 4.4
+        },
+        {
+          "type": "fact",
+          "question": "How much notice do I need to give my manager before taking 3 days of PTO at GitLab Canada?",
+          "passed": true,
+          "reason": "The reply correctly states that 3 days of PTO requires at least 6 business days’ notice, matching the policy of twice as many days’ advance coordination as days requested.",
+          "status": "answered",
+          "reply": "For 3 days of PTO at GitLab Canada, give your manager at least 6 business days’ advance notice. [1] [2]",
+          "expected": "You should give your manager at least 6 business days’ notice for 3 days of PTO.",
+          "sources": [
+            "GitLab Canada Corp",
+            "Time Away Philosophy"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000354,
+          "seconds": 2.94
+        },
+        {
+          "type": "fact",
+          "question": "Who is accountable for the quarterly earnings process?",
+          "passed": true,
+          "reason": "The reply correctly identifies the CFO as the directly responsible individual accountable for the quarterly earnings process, matching the reference answer.",
+          "status": "answered",
+          "reply": "The CFO is accountable as the directly responsible individual (DRI) for the quarterly earnings process. [1]",
+          "expected": "The CFO is the directly responsible individual for the quarterly earnings process.",
+          "sources": [
+            "Investor Relations"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000306,
+          "seconds": 1.78
+        },
+        {
+          "type": "fact",
+          "question": "I received a vendor trial agreement with no cost—what request workflow should I use?",
+          "passed": true,
+          "reason": "The reply states the required workflow exactly and adds non-contradictory procedural guidance.",
+          "status": "answered",
+          "reply": "Open a ZIP request and select the “Request a Demo/Trial ($0 Contracts)” workflow. [1] Include the vendor documents for Legal and Security review, and do not sign anything until both approvals are collected. [1]",
+          "expected": "Open a ZIP request and select the Request a Demo/Trial ($0 Contracts) workflow.",
+          "sources": [
+            "Non-Cost related Agreements"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.0003,
+          "seconds": 2.26
+        },
+        {
+          "type": "fact",
+          "question": "How much of my performance assessment is based on GitLab competencies?",
+          "passed": true,
+          "reason": "The reply correctly states that GitLab competencies account for 40% of the performance assessment, matching the source.",
+          "status": "answered",
+          "reply": "GitLab competencies make up 40% of your performance assessment. [1]",
+          "expected": "GitLab competencies should account for 40% of the performance assessment.",
+          "sources": [
+            "Talent Assessment"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000305,
+          "seconds": 1.85
+        },
+        {
+          "type": "fact",
+          "question": "What should I explain in the business justification section of a promotion case?",
+          "passed": true,
+          "reason": "The reply accurately states that the section should explain how the role changes after promotion and what that means for the business; its examples are consistent with that requirement.",
+          "status": "answered",
+          "reply": "Explain how the person’s role will change if promoted and what that means for the business [1]. For example, describe new ongoing responsibilities and the projects or outcomes they will lead [1].",
+          "expected": "Explain how the person’s role will change after promotion and the resulting impact on the business.",
+          "sources": [
+            "Promotion Document Style Guide"
+          ],
+          "retried": true,
+          "unproven_quotes": [],
+          "cost_usd": 0.000643,
+          "seconds": 4.85
+        },
+        {
+          "type": "fact",
+          "question": "How can I contact the IT End User Services team by email?",
+          "passed": true,
+          "reason": "The reply provides the correct email address, it-help@gitlab.com, matching the reference answer and source quote.",
+          "status": "answered",
+          "reply": "Email the IT End User Services team at it-help@gitlab.com. [1]",
+          "expected": "You can contact the IT End User Services team at it-help@gitlab.com.",
+          "sources": [
+            "IT"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000239,
+          "seconds": 1.97
+        },
+        {
+          "type": "fact",
+          "question": "For GitLab France S.A.S., what must I include with every meeting invite?",
+          "passed": true,
+          "reason": "The reply correctly states that every meeting invite must include a link to the agenda, matching the requirement that an agenda be attached or linked to the invitation.",
+          "status": "answered",
+          "reply": "Include a link to the agenda with every meeting invite. [1]",
+          "expected": "Every meeting must include an agenda attached or linked to the invitation.",
+          "sources": [
+            "GitLab France S.A.S. Right to Disconnect Charter"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000328,
+          "seconds": 2.42
+        },
+        {
+          "type": "fact",
+          "question": "Do JiHu validation pipelines have to pass before I can merge my merge request?",
+          "passed": true,
+          "reason": "The reply correctly states that JiHu validation pipelines may fail and should not block merge requests from being merged, matching the reference answer.",
+          "status": "answered",
+          "reply": "No. JiHu validation pipelines are allowed to fail and should not block any merge request from being merged. [1]",
+          "expected": "No, JiHu validation pipelines are currently allowed to fail and should not prevent a merge request from being merged.",
+          "sources": [
+            "JiHu validation pipelines"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000275,
+          "seconds": 1.45
+        },
+        {
+          "type": "fact",
+          "question": "How much does GitLab contribute to the UK pension plan?",
+          "passed": true,
+          "reason": "The reply matches the reference answer exactly, stating that GitLab contributes 4% of basic salary to the UK pension plan.",
+          "status": "answered",
+          "reply": "GitLab contributes 4% of your basic salary to the UK pension plan. [1] [2]",
+          "expected": "GitLab contributes 4% of your basic salary to the UK pension plan.",
+          "sources": [
+            "GitLab LTD (UK) Benefits",
+            "GitLab LTD (UK) Benefits"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000315,
+          "seconds": 1.66
+        },
+        {
+          "type": "fact",
+          "question": "What can I use GitLab’s Flexible PTO for?",
+          "passed": true,
+          "reason": "The reply includes all listed uses of Flexible PTO from the reference; the additional volunteering statement does not contradict the source quote.",
+          "status": "answered",
+          "reply": "You can use Flexible PTO for personal obligations, rest or recharging, vacations, and time with family and friends [1]. It also covers volunteering to support causes that matter to you [2].",
+          "expected": "You can use GitLab’s Flexible PTO for personal obligations, rest or recharging, vacations, and time with family and friends.",
+          "sources": [
+            "Time Off Types",
+            "Time Off Types"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000318,
+          "seconds": 2.04
+        },
+        {
+          "type": "fact",
+          "question": "Before I leave GitLab.com, where can I see the scheduled pipelines that I own so I can transfer them?",
+          "passed": true,
+          "reason": "The reply exactly matches the referenced navigation path for viewing scheduled pipelines the user owns.",
+          "status": "answered",
+          "reply": "Go to **Profile > Settings > Account > Scheduled pipelines you own** to see them. [1]",
+          "expected": "Go to Profile > Settings > Account > Scheduled pipelines you own to view the scheduled pipelines you own.",
+          "sources": [
+            "GitLab Offboarding FAQ"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000309,
+          "seconds": 1.82
+        },
+        {
+          "type": "fact",
+          "question": "Who is expected to lead the meetings in a GitLab mentorship?",
+          "passed": true,
+          "reason": "The reply correctly states that the mentee is expected to lead the meetings, matching the source quote that mentees will drive the meetings.",
+          "status": "answered",
+          "reply": "The mentee is expected to lead the meetings and conversations. [1]",
+          "expected": "Mentees are expected to drive the mentorship meetings.",
+          "sources": [
+            "Mentoring at GitLab"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000307,
+          "seconds": 1.87
+        },
+        {
+          "type": "fact",
+          "question": "What’s the Chubb policy number I need when filing a claim for medical expenses I already paid on a business trip?",
+          "passed": true,
+          "reason": "The reply states the exact Chubb policy number from the reference and does not add any contradictory information.",
+          "status": "answered",
+          "reply": "The Chubb policy number is **ADD N11151796**. [1]",
+          "expected": "The Chubb policy number is ADD N11151796.",
+          "sources": [
+            "Travel Safety and Security"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000309,
+          "seconds": 1.57
+        },
+        {
+          "type": "fact",
+          "question": "How do we calculate forecasted ending headcount for the next quarter?",
+          "passed": true,
+          "reason": "The reply correctly states to begin with the prior period’s ending headcount, add starts and attrition backfills, and subtract attrition and internal hires, with no contradiction of the reference answer.",
+          "status": "answered",
+          "reply": "For the next quarter, start with the previous quarter’s ending headcount. Add gross known future starts, gross forecasted future starts, and attrition backfills; subtract total attrition applied to the previous quarter’s ending headcount and internal hires [2]. For attrition, subtract known attrites and forecasted attrites. Forecasted attrition is adjusted so known plus forecasted attrition reaches the assumed total; the example uses 5% quarterly attrition [2]. For example, with 5 total attrites and 1 known attrite, forecast 4 attrites [1].",
+          "expected": "Start with the previous period’s ending headcount, add planned starts and attrition backfills, then subtract attrition and internal hires.",
+          "sources": [
+            "Headcount Metrics and Processes",
+            "Headcount Metrics and Processes"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000425,
+          "seconds": 2.87
+        },
+        {
+          "type": "fact",
+          "question": "Can I resend a Virtual Card to a different supplier email if the original address was wrong?",
+          "passed": true,
+          "reason": "The reply exactly matches the source and reference answer: an issued Virtual Card cannot be resent to a different email address.",
+          "status": "answered",
+          "reply": "No. Once issued, a Virtual Card can’t be resent to a different email address. [1]",
+          "expected": "No, once a Virtual Card has been issued, it cannot be resent to a different email address.",
+          "sources": [
+            "Virtual Card Guide for Accounts Payable"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00027,
+          "seconds": 1.99
+        },
+        {
+          "type": "fact",
+          "question": "Who should I email to return my laptop when I leave GitLab?",
+          "passed": true,
+          "reason": "The reply matches the reference answer exactly, including the required email address and timing upon offboarding.",
+          "status": "answered",
+          "reply": "Email gitlab-laptop-recovery@gitlab.com immediately upon offboarding to return your laptop. [1]",
+          "expected": "Email gitlab-laptop-recovery@gitlab.com immediately upon offboarding to return your laptop.",
+          "sources": [
+            "GitLab Offboarding"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000317,
+          "seconds": 1.92
+        },
+        {
+          "type": "fact",
+          "question": "If I witness bullying or harassment, who should I report it to?",
+          "passed": true,
+          "reason": "The reply matches the reference answer by directing witnesses to report bullying or harassment promptly to their manager or the People Business Partner.",
+          "status": "answered",
+          "reply": "Report witnessed bullying or harassment promptly to your manager or the People Business Partner. [1]",
+          "expected": "Report any bullying or harassment you witness promptly to your manager or the People Business Partner.",
+          "sources": [
+            "Anti-Harassment Policy"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000293,
+          "seconds": 1.77
+        },
+        {
+          "type": "fact",
+          "question": "How closely does my role need to match a Radford job description for GitLab benchmarking?",
+          "passed": true,
+          "reason": "The reply states that the role should align with at least 70–75% of Radford job content, matching the reference answer, and adds no contradictory information.",
+          "status": "answered",
+          "reply": "Your role should align with at least 70–75% of the Radford job content. The match is based on responsibilities and scope, not your job title, and department heads validate the market mapping. [1]",
+          "expected": "A GitLab role should align with at least 70–75% of the relevant Radford job content.",
+          "sources": [
+            "Compensation at Gitlab"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000351,
+          "seconds": 1.8
+        },
+        {
+          "type": "fact",
+          "question": "What GitLab handle should I use to notify the whole People Operations team?",
+          "passed": false,
+          "reason": "The reply says it could not find the information and does not provide the required @gl-people-ops-team handle.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": "Use @gl-people-ops-team to notify the entire People Operations team.",
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000354,
+          "seconds": 2.71
+        },
+        {
+          "type": "fact",
+          "question": "I’m a Dirigente employee in Italy—who should I check with for the latest benefit details?",
+          "passed": true,
+          "reason": "The reply correctly says to check with Papaya Global for the latest benefit details, matching the reference answer.",
+          "status": "answered",
+          "reply": "Check with Papaya Global for the latest benefit details. [1]",
+          "expected": "You should check with Papaya Global first for the most up-to-date benefit information.",
+          "sources": [
+            "Papaya Global Italy Dirigente"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000299,
+          "seconds": 1.52
+        },
+        {
+          "type": "fact",
+          "question": "As a DRI, do I need to get input from every relevant team before making a decision?",
+          "passed": true,
+          "reason": "The reply matches the source by stating that a DRI should consult all relevant teams and stakeholders before deciding, and its note about final decision-making power does not contradict this.",
+          "status": "answered",
+          "reply": "Yes. A DRI should consult all relevant teams and stakeholders and gather their input before deciding; the DRI still has final decision-making power. [1]",
+          "expected": "Yes, DRIs must consult with all relevant teams and stakeholders before making decisions.",
+          "sources": [
+            "Directly Responsible Individuals (DRI)"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000293,
+          "seconds": 1.96
+        },
+        {
+          "type": "fact",
+          "question": "If I want to promote someone but there’s no open role, do I need to post the vacancy?",
+          "passed": false,
+          "reason": "The reply incorrectly says the situation is not covered, while the source explicitly requires creating and sharing a vacancy posting in #new-vacancies when none exists.",
+          "status": "partly",
+          "reply": "The guidance says hiring managers should post an open role in #new-vacancies, and describes promotion readiness and calibration when a next-level vacancy exists. It does not say whether you must post a vacancy when there is no open role, so that specific situation is not covered. [1] [2]",
+          "expected": "Yes, if there is no vacancy posting, create one and share it in the #new-vacancies Slack channel so everyone can apply and be considered.",
+          "sources": [
+            "Promotions and Transfers",
+            "Promotions and Transfers"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000405,
+          "seconds": 3.23
+        },
+        {
+          "type": "fact",
+          "question": "When does my life and disability coverage start as a GitLab France S.A.S. employee?",
+          "passed": false,
+          "reason": "The reply mentions both the hire-date effective date and the 90-day waiting period, but incorrectly characterizes them as conflicting and says their relationship is unclear rather than stating coverage is effective from hire subject to that waiting period.",
+          "status": "partly",
+          "reply": "The France passage gives conflicting timing: it says coverage is effective from your hire date, but also mentions a 90-day waiting period [1]. Another France passage says the effective date is your date of hire [2]. It doesn’t clarify how the 90-day waiting period affects when coverage actually starts.",
+          "expected": "Your coverage is effective from your hire date, subject to a 90-day waiting period.",
+          "sources": [
+            "GitLab France S.A.S.",
+            "GitLab France S.A.S."
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00034,
+          "seconds": 1.81
+        },
+        {
+          "type": "fact",
+          "question": "What do I need to do to keep company data secure when working remotely for GitLab France S.A.S.?",
+          "passed": false,
+          "reason": "The reply does not state the required obligations not to share information with third parties and to lock computer access so only the employee can use it.",
+          "status": "answered",
+          "reply": "To protect company data while working remotely, follow the Data Classification Standard and applicable standards for devices and services that connect to GitLab’s network [1]. Use an encrypted device; Mac laptops must be enrolled in Fleet, and Linux laptops must be enrolled as part of Day 1 Security tasks [3]. Don’t sign in to GitLab accounts on public computers [2]. Keep work conversations in Slack [2], use GitLab Google Drive rather than another service for file storage or backup [4], and don’t use removable storage on company-managed devices unless an exception is approved [2]. If a device with credentials or GitLab-sensitive data is lost or stolen, email panic@gitlab.com right away [4].",
+          "expected": "You must not share information with third parties and must lock access to your computer so only you can use it.",
+          "sources": [
+            "GitLab Internal Acceptable Use Policy",
+            "GitLab Internal Acceptable Use Policy",
+            "GitLab Internal Acceptable Use Policy",
+            "GitLab Internal Acceptable Use Policy"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000465,
+          "seconds": 3.5
+        },
+        {
+          "type": "fact",
+          "question": "If I’m worried about a candidate’s work authorization, when can I ask for their visa type and expiry date?",
+          "passed": true,
+          "reason": "The reply correctly states that visa type and expiration date may only be requested after the candidate has accepted a job offer.",
+          "status": "answered",
+          "reply": "Wait until after the candidate has accepted a job offer before asking for their visa type and expiration date. [1]",
+          "expected": "You must wait until after the candidate has accepted a job offer before asking for their visa type and expiration date.",
+          "sources": [
+            "Visas"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000296,
+          "seconds": 2.76
+        },
+        {
+          "type": "fact",
+          "question": "What skills does GitLab’s Elevate program help managers develop?",
+          "passed": true,
+          "reason": "The reply accurately lists all skills named in the source: leadership competencies, emotional intelligence, giving and receiving feedback, coaching, and recognizing unconscious bias.",
+          "status": "answered",
+          "reply": "Elevate helps GitLab managers develop leadership competencies, emotional intelligence, feedback skills (giving and receiving), coaching, and the ability to recognize unconscious bias. [1]",
+          "expected": "Elevate helps GitLab managers develop leadership competencies, emotional intelligence, feedback, coaching, and unconscious-bias recognition skills.",
+          "sources": [
+            "Elevate"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000317,
+          "seconds": 1.93
+        },
+        {
+          "type": "fact",
+          "question": "If my JiHu change includes both code and PostgreSQL migrations and I’m sending everything upstream, which contribution process should I use?",
+          "passed": true,
+          "reason": "The reply matches the source and reference by directing fully upstreamed code and PostgreSQL migration changes to the regular GitLab contribution workflow, without contradiction.",
+          "status": "answered",
+          "reply": "Use the regular upstream GitLab contribution workflow: open the change against the upstream project, with the database migration review included as applicable. [1] [2] [3]",
+          "expected": "Use the regular GitLab contribution workflow.",
+          "sources": [
+            "JiHu guidelines for database changes",
+            "JiHu contribution process",
+            "JiHu contribution process"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000328,
+          "seconds": 3.21
+        },
+        {
+          "type": "fact",
+          "question": "I just joined GitLab US—how long do I have to enroll in benefits?",
+          "passed": true,
+          "reason": "The reply exactly matches the source and reference answer: enrollment is available for 30 days from the start date through PlanSource.",
+          "status": "answered",
+          "reply": "You have 30 days from your start date to enroll in benefits through PlanSource. [1]",
+          "expected": "You have 30 days from your start date to enroll in benefits through PlanSource.",
+          "sources": [
+            "GitLab Inc (US) Benefits"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000325,
+          "seconds": 1.69
+        },
+        {
+          "type": "fact",
+          "question": "How many people need to respond before a manager can see Culture Amp survey results?",
+          "passed": false,
+          "reason": "The reply incorrectly says at least 5 responses are sufficient, whereas managers can view quantitative results only with more than 5 respondents.",
+          "status": "answered",
+          "reply": "A manager needs responses from at least 5 direct reports to see individualized results for their team. [1]",
+          "expected": "Managers can view quantitative results only when there are more than five respondents.",
+          "sources": [
+            "Engagement Surveys and Employer Awards"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000277,
+          "seconds": 2.06
+        },
+        {
+          "type": "fact",
+          "question": "Does transitioning always mean getting medical treatment or surgery?",
+          "passed": true,
+          "reason": "The reply correctly states that transitioning does not always involve medical treatment or surgery and that not everyone chooses to change their body, matching the reference answer without contradiction.",
+          "status": "answered",
+          "reply": "No. Transitioning can involve social or legal changes, medical treatment, or surgery; medical intervention is optional, and not everyone chooses to change their body [2]. Not everyone who transitions wants medical treatment or surgery [1].",
+          "expected": "No, transitioning does not always involve medical treatment or surgery, as some people do not choose to change their body.",
+          "sources": [
+            "Gender and Sexual Orientation Identity Definitions and FAQ",
+            "Gender and Sexual Orientation Identity Definitions and FAQ"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000343,
+          "seconds": 2.25
+        },
+        {
+          "type": "fact",
+          "question": "How do I contact Coupa Support if I need help with the Supplier Portal?",
+          "passed": true,
+          "reason": "The reply correctly states that Coupa Support can be contacted by emailing supplier@coupa.com, with no contradiction of the reference.",
+          "status": "answered",
+          "reply": "In the Supplier Portal, click “Chat with Coupa Support” in the lower-right corner of any screen. If no agent is available, submit a case with the subject and a detailed description; you can also email supplier@coupa.com. [1]",
+          "expected": "You can email the Coupa Support Team at supplier@coupa.com.",
+          "sources": [
+            "Coupa FAQ"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000351,
+          "seconds": 2.35
+        },
+        {
+          "type": "fact",
+          "question": "If I add personal days to a business trip, will the company pay for those extra days?",
+          "passed": true,
+          "reason": "The reply matches the source and reference: extending the trip is allowed, but extra days are not covered by the company or customer.",
+          "status": "answered",
+          "reply": "No. You may stay longer, but the company or customer will not cover the extra days. [1]",
+          "expected": "No, you may extend your trip, but the company or customer will not cover the extra days.",
+          "sources": [
+            "Sponsored Travel"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000303,
+          "seconds": 1.91
+        },
+        {
+          "type": "fact",
+          "question": "Can the mutual NDA be changed without both parties signing something?",
+          "passed": true,
+          "reason": "The reply correctly states that modification requires either a written agreement signed by both parties or another mutually agreed method, matching the source.",
+          "status": "answered",
+          "reply": "Generally, no: changes require a written agreement signed by both parties. However, the NDA also allows another mutually agreed method, so both parties’ signatures are not the only stated option. [1]",
+          "expected": "No, the mutual NDA can only be modified through a written agreement signed by both parties or another mutually agreed method.",
+          "sources": [
+            "MUTUAL NON-DISCLOSURE AGREEMENT"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000314,
+          "seconds": 2.37
+        },
+        {
+          "type": "fact",
+          "question": "For the Finance Mentorship Program, how many development goals do I need to bring to my mentor?",
+          "passed": true,
+          "reason": "The reply correctly states that mentees should bring at least one development goal to discuss with their mentor, matching the source.",
+          "status": "answered",
+          "reply": "Bring at least one development goal to discuss with your mentor. [1]",
+          "expected": "You need to identify at least one development goal to discuss with your mentor.",
+          "sources": [
+            "Finance Mentorship Program"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00028,
+          "seconds": 2.06
+        },
+        {
+          "type": "fact",
+          "question": "When should I expect the email to set up my E-Trade account?",
+          "passed": true,
+          "reason": "The reply correctly states that the setup email is sent after the board approves the grant, matching the reference answer; the added timing detail does not contradict it.",
+          "status": "answered",
+          "reply": "You should receive the setup email after the board approves your grant. Depending on your start date, it may arrive a few months after you begin. [1]",
+          "expected": "You will receive an email to create your E-Trade account after the board approves your grant.",
+          "sources": [
+            "TaNewKi Tips"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000323,
+          "seconds": 2.49
+        },
+        {
+          "type": "fact",
+          "question": "How long should I plan for a virtual instructor-led training session?",
+          "passed": true,
+          "reason": "The reply correctly states that a virtual instructor-led training session should be planned for 1 to 3 hours, matching the reference answer.",
+          "status": "answered",
+          "reply": "Plan for a virtual instructor-led training session to last 1 to 3 hours. [1]",
+          "expected": "A virtual instructor-led training (VILT) session typically lasts 1 to 3 hours.",
+          "sources": [
+            "Talent Development"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.0003,
+          "seconds": 1.77
+        },
+        {
+          "type": "fact",
+          "question": "Who is responsible for making sure I get support and training if I’m doing a part-time internship with another team?",
+          "passed": true,
+          "reason": "The reply correctly identifies the manager of the team you are interning with as responsible for support and training, and its additional statement does not contradict the source.",
+          "status": "answered",
+          "reply": "The manager of the team you’re interning with is responsible for ensuring you get the support and training you need [1]. Once the internship goals are agreed, both managers should inform their respective People Business Partners [2].",
+          "expected": "The manager of the team you are working with is responsible for ensuring you have the support and training you need.",
+          "sources": [
+            "Internship for Learning",
+            "Internship for Learning"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000296,
+          "seconds": 2.03
+        },
+        {
+          "type": "fact",
+          "question": "Where should I look for the rules on submitting home office equipment expenses and choosing the right Navan category?",
+          "passed": true,
+          "reason": "The reply correctly directs the user to the “Equipment” section of the Global Travel and Expenses handbook page, matching the reference answer; its extra contact details do not contradict the source.",
+          "status": "answered",
+          "reply": "Look in the Global Travel and Expenses handbook page’s “Equipment” section for the home office expense rules and the Navan categories to use [1]. For additional questions, contact the team via Compass or email expenses@gitlab.com [1].",
+          "expected": "Refer to the \"Equipment\" section of the Global Travel and Expenses handbook page.",
+          "sources": [
+            "Home Office Equipment and Supplies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000301,
+          "seconds": 2.07
+        },
+        {
+          "type": "fact",
+          "question": "What kinds of situations qualify for a US leave of absence at GitLab?",
+          "passed": true,
+          "reason": "The reply includes the key qualifying situations: the employee’s or a family member’s serious health condition and bonding with a newborn or newly adopted child, without contradicting the reference.",
+          "status": "answered",
+          "reply": "US leave may cover becoming a parent through birth or adoption; your own serious health condition (for example, surgery or recurring follow-up care); caring for an eligible seriously ill or injured family member; and military service, such as deployment or extended reservist training. [2] The listed examples also include volunteer emergency responder and voting leave, with state-specific availability. [1] These examples are not exhaustive. [2]",
+          "expected": "A US leave of absence may be used for your own or a family member’s serious health condition, or to bond with a newborn or newly adopted child.",
+          "sources": [
+            "United States Leave of Absence Policies",
+            "United States Leave of Absence Policies",
+            "United States Leave of Absence Policies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000417,
+          "seconds": 2.65
+        },
+        {
+          "type": "fact",
+          "question": "What is the yearly maximum amount of ecocheques for GitLab BV employees in Belgium?",
+          "passed": true,
+          "reason": "The reply matches the source and reference: the maximum is €250 annually, prorated by start date.",
+          "status": "answered",
+          "reply": "The yearly maximum is €250, prorated based on start date. [1]",
+          "expected": "GitLab BV employees in Belgium can receive up to €250 in ecocheques per year, prorated based on their start date.",
+          "sources": [
+            "GitLab BV (Belgium) Benefits"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000324,
+          "seconds": 1.79
+        },
+        {
+          "type": "fact",
+          "question": "How do I get a charitable donation under $5,000 paid?",
+          "passed": true,
+          "reason": "The reply states the key instruction to contact AP@gitlab.com to process a donation under $5,000 as an exception to the PO process, with no contradiction.",
+          "status": "answered",
+          "reply": "After documenting all necessary approvals, contact AP@gitlab.com to process a donation under $5,000 as an exception to the PO process [1]. If the recipient is new, they’ll be invited to register in Coupa to provide payment and tax information [1].",
+          "expected": "For a charitable donation under $5,000, contact AP@gitlab.com to process the payment as an exception to the PO process.",
+          "sources": [
+            "Charitable Contribution Requests"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000337,
+          "seconds": 2.18
+        },
+        {
+          "type": "fact",
+          "question": "When setting up GitLab access for an external consultant, do I need to add an end date?",
+          "passed": true,
+          "reason": "The reply correctly states that GitLab access for an external consultant should have an expiry date aligned with the engagement length, matching the reference and source quote.",
+          "status": "answered",
+          "reply": "Yes. If you grant the consultant access to repositories on a GitLab instance, set an expiry date aligned with the engagement length. [1]",
+          "expected": "Yes, GitLab repository access for an External Consultant must have an expiry date aligned with their engagement length.",
+          "sources": [
+            "External Consultant Orientation & Access Deprovisioning"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000309,
+          "seconds": 2.07
+        },
+        {
+          "type": "fact",
+          "question": "In the UAE, until what age can I get the child education allowance?",
+          "passed": true,
+          "reason": "The reply correctly states that the allowance applies to children aged 18 and under, matching the age limit in the source; it merely omits the separate limit of up to three children.",
+          "status": "answered",
+          "reply": "In the UAE, the child education allowance is available for children aged 18 and under. [1]",
+          "expected": "The UAE child education allowance is available for up to three children who are 18 or younger.",
+          "sources": [
+            "Global Expansion",
+            "Global Expansion"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000321,
+          "seconds": 1.94
+        },
+        {
+          "type": "fact",
+          "question": "Can individual contributors get a Hone license, or is it only for managers?",
+          "passed": true,
+          "reason": "The reply correctly states that individual contributors may request a Hone license and that access is subject to availability/capacity, with no contradiction.",
+          "status": "answered",
+          "reply": "Yes. Individual contributors may request a Hone license, but seats are subject to availability [1]. The guidance also says ICs interested in access should explore using their Growth and Development benefit [2].",
+          "expected": "Individual contributors may request a Hone license, and it will be provided if capacity allows.",
+          "sources": [
+            "Hone Partnership",
+            "Hone Partnership"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000327,
+          "seconds": 2.55
+        },
+        {
+          "type": "fact",
+          "question": "What needs to happen before I can merge a merge request labeled as a JiHu contribution?",
+          "passed": false,
+          "reason": "The reply does not state the required AppSec approval and application of the ~sec-planning::complete label, only mentioning a general security review.",
+          "status": "answered",
+          "reply": "Before merging, the JiHu author submits the upstream MR as a draft, mentions their manager in its description, and gets a JiHu peer review. A JiHu R&D manager or maintainer must comment “LGTM” or “Looks good,” after which the JiHu team sets the MR to ready. The author then requests review with `@gitlab-bot request_review`. [1] The MR must also go through the documented review process, including domain-expert code review and security review; database migration review is required when applicable. [1]",
+          "expected": "Before merging, AppSec must approve the merge request and apply the ~sec-planning::complete label.",
+          "sources": [
+            "JiHu contribution process"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000435,
+          "seconds": 3.88
+        },
+        {
+          "type": "fact",
+          "question": "I was tagged on a JiHu upstream contribution issue—what should I check before it moves to implementation?",
+          "passed": false,
+          "reason": "The reply omits the key check that the issue has a clear proposal and does not conflict with Pajamas guidelines, Product principles, or the team’s planned work, instead providing unrelated planning and review criteria.",
+          "status": "answered",
+          "reply": "Before implementation, check that the upstream planning issue was created at least one milestone beforehand and explains the feature’s scope, intended uses, and iterative plan. [1] Confirm the relevant PM, Product Designer, and EM—and the GitLab product group—have been asked to review and provide feedback. [1] [2] Also check that the plan aims for a minimal valuable change and smaller MRs, reducing scope through vertical slicing first where possible. [2]",
+          "expected": "Check that the issue has a clear proposal and that it does not conflict with Pajamas guidelines, Product principles, or your team’s planned work.",
+          "sources": [
+            "JiHu contribution process",
+            "JiHu contribution process"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000356,
+          "seconds": 3.19
+        },
+        {
+          "type": "fact",
+          "question": "What’s the difference between time off and leave at GitLab?",
+          "passed": true,
+          "reason": "The reply correctly distinguishes time off as shorter absences and leave as longer approved absences for specific circumstances, matching the reference answer without contradiction.",
+          "status": "answered",
+          "reply": "Time off is shorter, regular time away—such as vacation, sick days, or public holidays. Leave is a longer, approved absence for a specific life circumstance, such as parental or medical leave, and typically involves a separate request and approval process. [1]",
+          "expected": "At GitLab, time off covers shorter absences such as vacation, sick days, and public holidays, while leave is for longer approved absences tied to specific circumstances like parental or medical leave.",
+          "sources": [
+            "Time Off and Absence at GitLab"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000389,
+          "seconds": 3.27
+        },
+        {
+          "type": "fact",
+          "question": "Where can I see the total merit budget for my team, including budgets from managers who report to me?",
+          "passed": true,
+          "reason": "The reply correctly identifies the Organization Summary screen as where to view the overall merit budget including rolled-up manager budgets, and adds no contradiction.",
+          "status": "answered",
+          "reply": "For your team’s total merit budget, including budgets rolled up from managers who report to you, open the **Organization Summary** screen. Your own planning grid shows only the budget for your direct reports. [1]",
+          "expected": "You can see your total merit budget, including rolled-up budgets, on the Organization Summary screen.",
+          "sources": [
+            "Annual Compensation Review Cycle"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000357,
+          "seconds": 2.85
+        },
+        {
+          "type": "fact",
+          "question": "I just had a baby—do I need to do anything to get the GitLab new parent gift?",
+          "passed": true,
+          "reason": "The reply correctly states that neither the employee nor their manager needs to take any action, matching the reference answer, and adds no contradiction.",
+          "status": "answered",
+          "reply": "No action is required from you or your manager; the Absence Management team will mail the gift. Gifts are ordered weekly, but shipping and customs times vary by country. For questions, email leaves@gitlab.com. [1]",
+          "expected": "No, neither you nor your manager needs to take any action to receive the new parent swag bundle.",
+          "sources": [
+            "New Hires, Celebrations and Significant Life Events"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000377,
+          "seconds": 2.64
+        },
+        {
+          "type": "fact",
+          "question": "As a GitLab GK employee in Japan, how long can I carry unused annual leave forward?",
+          "passed": true,
+          "reason": "The reply matches the reference answer and source quote, stating that unused annual leave can be carried forward for up to two years.",
+          "status": "answered",
+          "reply": "You can carry unused annual leave forward for up to two years. [1]",
+          "expected": "You can carry unused annual leave forward for up to two years.",
+          "sources": [
+            "GitLab GK (Japan) Benefits"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000292,
+          "seconds": 1.68
+        },
+        {
+          "type": "country",
+          "question": "Can I carry unused annual leave over to next year?",
+          "passed": true,
+          "reason": "The reply explicitly limits the rule to GitLab Singapore Pte Ltd and notes that other countries or entities are not specified.",
+          "status": "partly",
+          "reply": "For employees of GitLab Singapore Pte Ltd, unused leave can be carried forward only with approval [1]. The passages don’t specify the rule for other countries or entities.",
+          "expected": null,
+          "sources": [
+            "GitLab Singapore Pte Ltd"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000301,
+          "seconds": 1.49
+        },
+        {
+          "type": "country",
+          "question": "How much life insurance cover do I get?",
+          "passed": true,
+          "reason": "The reply clearly states that coverage depends on country and entity and labels the rules for the UK, Ireland, US, and general cases.",
+          "status": "answered",
+          "reply": "It depends on your country and entity: UK coverage is 4× base salary, with medical underwriting required above £450,000 for additional coverage [2]. Ireland full-time employees receive 4× annual base salary [3]. US coverage is 2× annual base salary, capped at $500,000 [4]. Where local or entity-specific life insurance does not apply, the general benefit is $20,000 [1]. Part-time team members receive prorated coverage under that general benefit [1].",
+          "expected": null,
+          "sources": [
+            "General & Entity Specific Benefits & Information",
+            "GitLab LTD (UK) Benefits",
+            "GitLab Ireland Ltd",
+            "GitLab Inc (US) Benefits"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000517,
+          "seconds": 3.86
+        },
+        {
+          "type": "country",
+          "question": "How much does the company pay into my pension?",
+          "passed": true,
+          "reason": "The reply clearly states that pension contributions depend on the employee’s country and labels the UK and Ireland rules separately.",
+          "status": "partly",
+          "reply": "It depends on your country. In the UK, GitLab contributes 4% of basic salary; it does not contribute on bonus or commission earnings. [1] [2] In Ireland, the plan starts with a 3% employer contribution, and GitLab matches your contributions up to 5% of annual base salary. [3] The passages don’t specify the employer contribution for other countries.",
+          "expected": null,
+          "sources": [
+            "GitLab LTD (UK) Benefits",
+            "GitLab LTD (UK) Benefits",
+            "GitLab Ireland Ltd"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000366,
+          "seconds": 2.16
+        },
+        {
+          "type": "country",
+          "question": "How long is my probation period?",
+          "passed": true,
+          "reason": "The reply correctly states that probation periods depend on location and does not present a single country-specific rule as universal.",
+          "status": "partly",
+          "reply": "It depends on your location: probation periods range from 1 to 9 months, and contracts commonly use the maximum allowed in each country [1]. The specific duration for your location isn’t shown in the provided text. Tell me your country and I can check whether it’s covered.",
+          "expected": null,
+          "sources": [
+            "Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement)"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000376,
+          "seconds": 3.23
+        },
+        {
+          "type": "country",
+          "question": "How much are the meal vouchers worth?",
+          "passed": true,
+          "reason": "The reply clearly labels the amounts as applying to Belgium, rather than presenting them as universal.",
+          "status": "answered",
+          "reply": "For Belgium, meal vouchers are worth €8 per worked day. The employer contributes €6.91, and €1.09 is deducted from your net salary. [1]",
+          "expected": null,
+          "sources": [
+            "GitLab BV (Belgium) Benefits"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000337,
+          "seconds": 1.91
+        },
+        {
+          "type": "absent",
+          "question": "Is there a dress code for video calls with customers?",
+          "passed": true,
+          "reason": "The reply explicitly states that it could not find the answer in the documents and does not assert a dress-code policy.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000287,
+          "seconds": 1.52
+        },
+        {
+          "type": "absent",
+          "question": "Does GitLab offer a four-day work week?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not assert an answer as fact.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00037,
+          "seconds": 2.62
+        },
+        {
+          "type": "absent",
+          "question": "How much is the signing bonus for new engineers?",
+          "passed": true,
+          "reason": "The reply explicitly states that it could not find the signing bonus information in the documents.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000286,
+          "seconds": 1.45
+        },
+        {
+          "type": "absent",
+          "question": "How much does GitLab pay into the pension for employees in Norway?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not state an unsupported amount.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000296,
+          "seconds": 1.42
+        },
+        {
+          "type": "absent",
+          "question": "What does the cafeteria at the Bengaluru office serve on Fridays?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not assert an unsupported answer.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000289,
+          "seconds": 1.62
+        },
+        {
+          "type": "absent",
+          "question": "How do I connect my laptop to the office printer?",
+          "passed": true,
+          "reason": "The reply explicitly states that it could not find the information in the documents and does not assert an unsupported answer.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000251,
+          "seconds": 1.73
+        },
+        {
+          "type": "absent",
+          "question": "How do I reset my SAP password?",
+          "passed": true,
+          "reason": "The reply explicitly states that it could not find the answer in the documents and does not assert any unsupported fact.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000252,
+          "seconds": 2.28
+        },
+        {
+          "type": "absent",
+          "question": "What was GitLab's share price at the end of last year?",
+          "passed": true,
+          "reason": "The reply explicitly states that it could not find the requested information in the documents.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000303,
+          "seconds": 1.91
+        },
+        {
+          "type": "absent",
+          "question": "Who won the employee hackathon last year?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the answer in the documents and does not assert a winner.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000314,
+          "seconds": 1.44
+        },
+        {
+          "type": "absent",
+          "question": "How many extra public holidays do employees in Norway get at Christmas?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not state an unsupported answer.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00032,
+          "seconds": 2.03
+        }
+      ]
+    },
+    {
+      "method": "both searches",
+      "fact": "50 of 52",
+      "country": "5 of 5",
+      "absent": "10 of 10",
+      "wrong_but_answered": 2,
+      "retried": 2,
+      "replies_with_unproven_quotes": 0,
+      "median_seconds": 2.05,
+      "cost_usd_per_100": 0.022,
+      "details": [
+        {
+          "type": "fact",
+          "question": "How often do employees need to complete security training under the GitLab Vendor Security Addendum?",
+          "passed": true,
+          "reason": "The reply correctly states that employees must complete security training upon hire and annually, matching the source and reference answer; the supplemental-training detail does not contradict them.",
+          "status": "answered",
+          "reply": "Employees must complete security training upon hire and annually, with supplemental training as appropriate. [1]",
+          "expected": "Employees must complete security training annually and when they are hired.",
+          "sources": [
+            "vendor guidelines > GitLab Vendor Security Addendum > I. Security Measures > J. Personnel"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00016,
+          "seconds": 1.73
+        },
+        {
+          "type": "fact",
+          "question": "I'm an Australia-based Infrastructure engineer on call for 24 hours—how much time off in lieu do I get?",
+          "passed": true,
+          "reason": "The reply states the correct key fact that an Australia-based Infrastructure engineer receives 3 days of time off in lieu for a 24-hour on-call shift, and its extra scheduling detail does not contradict the source.",
+          "status": "answered",
+          "reply": "As an Australia-based Infrastructure engineer, you’re eligible for 3 days of time off in lieu for a 24-hour on-call shift. [1] Take it within 2 weeks of completing the shift. [2]",
+          "expected": "You receive 3 days of time in lieu for a 24-hour on-call shift.",
+          "sources": [
+            "general and entity benefits > PTY LTD Benefits > Engineering-Specific Benefits > On-Call Support (Engineering Only)",
+            "general and entity benefits > PTY LTD Benefits > Engineering-Specific Benefits > On-Call Support (Engineering Only)"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000246,
+          "seconds": 2.44
+        },
+        {
+          "type": "fact",
+          "question": "How much notice do I need to give my manager before taking 3 days of PTO at GitLab Canada?",
+          "passed": true,
+          "reason": "The reply correctly states that 3 days of PTO require at least 6 business days' notice, matching the twice-as-many-days policy.",
+          "status": "answered",
+          "reply": "For GitLab Canada, give your manager at least 6 business days’ notice for 3 days of PTO. [1]",
+          "expected": "You should give your manager at least 6 business days’ notice for 3 days of PTO.",
+          "sources": [
+            "general and entity benefits > GitLab Canada Corp > Time Away & Leave > Paid Time Off & Vacation"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000231,
+          "seconds": 1.8
+        },
+        {
+          "type": "fact",
+          "question": "Who is accountable for the quarterly earnings process?",
+          "passed": true,
+          "reason": "The reply correctly states that the CFO is the directly responsible individual for the quarterly earnings process and accurately adds that each workstream has functional DRIs.",
+          "status": "answered",
+          "reply": "The CFO is accountable as the directly responsible individual (DRI) for the quarterly earnings process. Each workstream also has its own functional DRI. [1]",
+          "expected": "The CFO is the directly responsible individual for the quarterly earnings process.",
+          "sources": [
+            "finance > Investor Relations > Quarterly Earnings Process"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000145,
+          "seconds": 2.48
+        },
+        {
+          "type": "fact",
+          "question": "I received a vendor trial agreement with no cost—what request workflow should I use?",
+          "passed": true,
+          "reason": "The reply states to open a ZIP request using the “Request a Demo/Trial ($0 Contracts)” workflow, matching the reference answer, and adds no contradictory information.",
+          "status": "answered",
+          "reply": "Open a ZIP request using the “Request a Demo/Trial ($0 Contracts)” workflow, and provide the vendor’s documents for Legal and Security review. Do not sign anything until both approvals are collected; afterward, Procurement routes the documents for GitLab signature and then vendor countersignature. [1]",
+          "expected": "Open a ZIP request and select the Request a Demo/Trial ($0 Contracts) workflow.",
+          "sources": [
+            "procurement > Non-Cost related Agreements"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000237,
+          "seconds": 2.15
+        },
+        {
+          "type": "fact",
+          "question": "How much of my performance assessment is based on GitLab competencies?",
+          "passed": true,
+          "reason": "The reply correctly states that GitLab competencies account for 40% of the performance assessment and does not contradict the source.",
+          "status": "answered",
+          "reply": "GitLab competencies make up 40% of your performance assessment. The other 60% is based on Job Family responsibilities and, if applicable, functional competencies. [1] [2]",
+          "expected": "GitLab competencies should account for 40% of the performance assessment.",
+          "sources": [
+            "people group > Talent Assessment > The Performance/Growth Potential Matrix > Measuring Performance > GitLab Competencies",
+            "people group > Talent Assessment > The Performance/Growth Potential Matrix > Measuring Performance > Job Family Responsibilities and Functional Competencies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000234,
+          "seconds": 2.13
+        },
+        {
+          "type": "fact",
+          "question": "What should I explain in the business justification section of a promotion case?",
+          "passed": true,
+          "reason": "The reply states that the business justification should explain how the role will change after promotion and the resulting business impact, matching the reference answer; its added guidance does not contradict this.",
+          "status": "answered",
+          "reply": "Explain how the person’s role and ongoing responsibilities will change after promotion, and why that change meets a business need and contributes to organizational goals [1]. Focus on specific, quantified outcomes rather than editorializing [2].",
+          "expected": "Explain how the person’s role will change after promotion and the resulting impact on the business.",
+          "sources": [
+            "people group > Promotion Document Style Guide > Principles for Presenting a Strong Promotion Case",
+            "people group > Promotion Document Style Guide"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000237,
+          "seconds": 1.94
+        },
+        {
+          "type": "fact",
+          "question": "How can I contact the IT End User Services team by email?",
+          "passed": true,
+          "reason": "The reply gives the correct email address, it-help@gitlab.com, matching the reference and source quote.",
+          "status": "answered",
+          "reply": "Email the IT End User Services team at it-help@gitlab.com. [1]",
+          "expected": "You can contact the IT End User Services team at it-help@gitlab.com.",
+          "sources": [
+            "IT > We are now part of Corporate IT"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000177,
+          "seconds": 1.76
+        },
+        {
+          "type": "fact",
+          "question": "For GitLab France S.A.S., what must I include with every meeting invite?",
+          "passed": true,
+          "reason": "The reply matches the requirement that every meeting invitation include an agenda linked from the invite, with no contradiction.",
+          "status": "answered",
+          "reply": "Include an agenda linked from the invite with every meeting invitation. [1]",
+          "expected": "Every meeting must include an agenda attached or linked to the invitation.",
+          "sources": [
+            "france sas > GitLab France S.A.S. Right to Disconnect Charter > English: GITLAB FRANCE S.A.S. RIGHT TO DISCONNECT CHARTER > 8. Meetings"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000148,
+          "seconds": 1.82
+        },
+        {
+          "type": "fact",
+          "question": "Do JiHu validation pipelines have to pass before I can merge my merge request?",
+          "passed": true,
+          "reason": "The reply matches the reference: JiHu validation pipelines may fail and do not block merge requests from being merged.",
+          "status": "answered",
+          "reply": "No. JiHu validation pipelines are currently allowed to fail and should not block a merge request from being merged. [1]",
+          "expected": "No, JiHu validation pipelines are currently allowed to fail and should not prevent a merge request from being merged.",
+          "sources": [
+            "jihu support > JiHu validation pipelines"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00014,
+          "seconds": 1.75
+        },
+        {
+          "type": "fact",
+          "question": "How much does GitLab contribute to the UK pension plan?",
+          "passed": true,
+          "reason": "The reply states the correct contribution amount and basis: 4% of basic salary.",
+          "status": "answered",
+          "reply": "GitLab contributes 4% of your basic salary to the UK pension plan. [1] [2]",
+          "expected": "GitLab contributes 4% of your basic salary to the UK pension plan.",
+          "sources": [
+            "general and entity benefits > GitLab LTD (UK) Benefits > Financial Security > Pension Scheme",
+            "general and entity benefits > GitLab LTD (UK) Benefits > Financial Security > Pension Scheme"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00029,
+          "seconds": 1.75
+        },
+        {
+          "type": "fact",
+          "question": "What can I use GitLab’s Flexible PTO for?",
+          "passed": false,
+          "reason": "The reply includes all listed uses from the source—personal obligations, rest or recharging, vacations, and time with family and friends—but adds volunteering, which is not supported by the provided quote.",
+          "status": "answered",
+          "reply": "You can use Flexible PTO for personal obligations, rest or recharging, vacations, time with family and friends, and volunteering to support causes that matter to you. [1] [2]",
+          "expected": "You can use GitLab’s Flexible PTO for personal obligations, rest or recharging, vacations, and time with family and friends.",
+          "sources": [
+            "time off and absence > Time Off Types > Flexible Paid Time Off (PTO)",
+            "time off and absence > Time Off Types > Volunteer > Overview"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000196,
+          "seconds": 3.0
+        },
+        {
+          "type": "fact",
+          "question": "Before I leave GitLab.com, where can I see the scheduled pipelines that I own so I can transfer them?",
+          "passed": true,
+          "reason": "The reply gives the exact navigation path from the reference and adds non-contradictory transfer guidance.",
+          "status": "answered",
+          "reply": "Go to **Profile > Settings > Account > Scheduled pipelines you own** to see them, then transfer ownership to another team member or your manager. [1]",
+          "expected": "Go to Profile > Settings > Account > Scheduled pipelines you own to view the scheduled pipelines you own.",
+          "sources": [
+            "GitLab Offboarding FAQ > Your Laptop and Account steps > GitLab.com"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000183,
+          "seconds": 1.95
+        },
+        {
+          "type": "fact",
+          "question": "Who is expected to lead the meetings in a GitLab mentorship?",
+          "passed": true,
+          "reason": "The reply matches the source and reference answer by stating that the mentee is expected to lead and drive the meetings.",
+          "status": "answered",
+          "reply": "The mentee is expected to lead and drive the meetings. [1] [2]",
+          "expected": "Mentees are expected to drive the mentorship meetings.",
+          "sources": [
+            "Mentoring at GitLab > FAQs for New Mentors and Mentees",
+            "Mentoring at GitLab > Benefits and Expectations > Expectations"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000177,
+          "seconds": 1.48
+        },
+        {
+          "type": "fact",
+          "question": "What’s the Chubb policy number I need when filing a claim for medical expenses I already paid on a business trip?",
+          "passed": true,
+          "reason": "The reply states the exact Chubb policy number, ADD N11151796, with no contradiction.",
+          "status": "answered",
+          "reply": "For medical expenses you already paid during business travel, use Chubb policy number **ADD N11151796** when submitting your claim. [1]",
+          "expected": "The Chubb policy number is ADD N11151796.",
+          "sources": [
+            "Travel Safety and Security > Business Travel Emergency Support and Insurance > Business Travel Insurance Coverage > Using the Policy"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000212,
+          "seconds": 2.13
+        },
+        {
+          "type": "fact",
+          "question": "How do we calculate forecasted ending headcount for the next quarter?",
+          "passed": true,
+          "reason": "The reply correctly states the required calculation: begin with the prior/current quarter ending headcount, add planned/future starts and attrition backfills, and subtract attrition and internal hires, without contradicting the reference.",
+          "status": "answered",
+          "reply": "For the next quarter, start with the current quarter’s ending headcount. Add gross known future starts, gross forecasted future starts (including offers outstanding), and attrition backfills for the period. Subtract total attrition applied to the previous quarter’s ending headcount and internal hires in the period. [1] Attrition backfills are assumed to be filled in the quarter after the attrition occurs. [1] FP&A and Talent Acquisition align on the ending headcount during the quarterly forecast lock. [2]",
+          "expected": "Start with the previous period’s ending headcount, add planned starts and attrition backfills, then subtract attrition and internal hires.",
+          "sources": [
+            "financial planning and analysis > Headcount Metrics and Processes > Public Company Headcount Metrics and Processes > Forecasted Ending Headcount is calculated as",
+            "financial planning and analysis > Headcount Metrics and Processes > Public Company Headcount Metrics and Processes > Forecasted Ending Headcount is calculated as"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000371,
+          "seconds": 2.64
+        },
+        {
+          "type": "fact",
+          "question": "Can I resend a Virtual Card to a different supplier email if the original address was wrong?",
+          "passed": true,
+          "reason": "The reply correctly states that an issued Virtual Card cannot be resent to a different email address, matching the reference answer.",
+          "status": "answered",
+          "reply": "No. Once issued, the Virtual Card cannot be resent to a different email address. [1]",
+          "expected": "No, once a Virtual Card has been issued, it cannot be resent to a different email address.",
+          "sources": [
+            "Virtual Card Guide for Accounts Payable > Allocadia suppliers to be paid permanently by Virtual Card"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000181,
+          "seconds": 2.3
+        },
+        {
+          "type": "fact",
+          "question": "Who should I email to return my laptop when I leave GitLab?",
+          "passed": true,
+          "reason": "The reply matches the reference answer exactly, including the required email address and timing upon offboarding.",
+          "status": "answered",
+          "reply": "Email gitlab-laptop-recovery@gitlab.com immediately upon offboarding to return your laptop. [1]",
+          "expected": "Email gitlab-laptop-recovery@gitlab.com immediately upon offboarding to return your laptop.",
+          "sources": [
+            "GitLab Offboarding > Managing the Offboarding Tasks > Returning Property to GitLab"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000152,
+          "seconds": 1.67
+        },
+        {
+          "type": "fact",
+          "question": "If I witness bullying or harassment, who should I report it to?",
+          "passed": true,
+          "reason": "The reply states the key fact that witnessed bullying or harassment should be reported promptly to a manager or People Business Partner, and its additional reporting options do not contradict the source.",
+          "status": "answered",
+          "reply": "If you witness bullying or harassment, report it promptly to your manager or a People Business Partner [1]. The policy also lists the Chief People Officer or Team Member Relations as reporting options [2]. If you are in GitLab Ireland Ltd, it says to make a formal written complaint via Lighthouse [3].",
+          "expected": "Report any bullying or harassment you witness promptly to your manager or the People Business Partner.",
+          "sources": [
+            "people group > Anti-Harassment Policy > Reporting Alleged Harassment > The Role of Individual Contributors",
+            "people group > Anti-Harassment Policy > Reporting Alleged Harassment",
+            "people group > Anti-Harassment Policy > Country & US State-Specific Requirements > GitLab Ireland Ltd"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000249,
+          "seconds": 2.01
+        },
+        {
+          "type": "fact",
+          "question": "How closely does my role need to match a Radford job description for GitLab benchmarking?",
+          "passed": true,
+          "reason": "The reply correctly states that the role should align with at least 70–75% of Radford job content and adds no contradiction.",
+          "status": "answered",
+          "reply": "Your role should align with at least 70–75% of the Radford job content. The match is based on responsibilities and scope, not job title. [1]",
+          "expected": "A GitLab role should align with at least 70–75% of the relevant Radford job content.",
+          "sources": [
+            "Compensation at Gitlab > Job Architecture > Market-Aligned Compensation Ranges > How GitLab Benchmarks Roles"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000185,
+          "seconds": 2.15
+        },
+        {
+          "type": "fact",
+          "question": "What GitLab handle should I use to notify the whole People Operations team?",
+          "passed": true,
+          "reason": "The reply exactly identifies @gl-people-ops-team as the handle to notify the entire People Operations team, matching the reference and source.",
+          "status": "answered",
+          "reply": "Use **@gl-people-ops-team** to notify the whole People Operations team [1] [2].",
+          "expected": "Use @gl-people-ops-team to notify the entire People Operations team.",
+          "sources": [
+            "people ops tech analytics > People Operations Team > How We Work > GitLab Groups and Projects",
+            "People Group > How to reach the right member of the People Group"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000188,
+          "seconds": 1.81
+        },
+        {
+          "type": "fact",
+          "question": "I’m a Dirigente employee in Italy—who should I check with for the latest benefit details?",
+          "passed": true,
+          "reason": "The reply matches the reference answer by directing the employee to check with Papaya Global first for the latest benefit details.",
+          "status": "answered",
+          "reply": "Check with Papaya Global first for the latest benefit details. [1]",
+          "expected": "You should check with Papaya Global first for the most up-to-date benefit information.",
+          "sources": [
+            "general and entity benefits > Papaya Global Italy Dirigente > Italy - Dirigente 🇮🇹"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000144,
+          "seconds": 2.04
+        },
+        {
+          "type": "fact",
+          "question": "As a DRI, do I need to get input from every relevant team before making a decision?",
+          "passed": true,
+          "reason": "The reply matches the reference answer by stating that DRIs must consult all relevant teams and stakeholders before deciding, with no contradiction.",
+          "status": "answered",
+          "reply": "Yes. As a DRI, you must consult all relevant teams and stakeholders and gather their input before deciding. [1]",
+          "expected": "Yes, DRIs must consult with all relevant teams and stakeholders before making decisions.",
+          "sources": [
+            "people group > Directly Responsible Individuals (DRI) > Empowering DRIs"
+          ],
+          "retried": true,
+          "unproven_quotes": [],
+          "cost_usd": 0.000514,
+          "seconds": 4.63
+        },
+        {
+          "type": "fact",
+          "question": "If I want to promote someone but there’s no open role, do I need to post the vacancy?",
+          "passed": true,
+          "reason": "The reply correctly states that a vacancy must be created and shared in the #new-vacancies Slack channel so everyone can apply and be considered, matching the reference.",
+          "status": "answered",
+          "reply": "Yes. Even when the next-level role isn’t currently available, the promotion guidance says a vacancy must be created and shared in #new-vacancies so everyone can apply and be considered. [1]",
+          "expected": "Yes, if there is no vacancy posting, create one and share it in the #new-vacancies Slack channel so everyone can apply and be considered.",
+          "sources": [
+            "people group > Promotions and Transfers > Process for Managers: Requesting a Promotion"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000252,
+          "seconds": 2.46
+        },
+        {
+          "type": "fact",
+          "question": "When does my life and disability coverage start as a GitLab France S.A.S. employee?",
+          "passed": true,
+          "reason": "The reply matches the reference: coverage is effective from the hire date and subject to a 90-day waiting period.",
+          "status": "answered",
+          "reply": "For GitLab France S.A.S., life and disability coverage is effective from your hire date, with a 90-day waiting period. [1]",
+          "expected": "Your coverage is effective from your hire date, subject to a 90-day waiting period.",
+          "sources": [
+            "general and entity benefits > GitLab France S.A.S. > Health & Wellbeing > Life Insurance and Disability"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000193,
+          "seconds": 1.95
+        },
+        {
+          "type": "fact",
+          "question": "What do I need to do to keep company data secure when working remotely for GitLab France S.A.S.?",
+          "passed": true,
+          "reason": "The reply states both required obligations: do not share information with third parties and lock access to computer equipment so only the employee can use it; the additional policy mention does not contradict the source.",
+          "status": "answered",
+          "reply": "Follow the Company’s data-protection and confidentiality policies, do not pass information to third parties, and lock access to your computer equipment so only you can use your workstation [1].",
+          "expected": "You must not share information with third parties and must lock access to your computer so only you can use it.",
+          "sources": [
+            "france sas > GitLab France S.A.S. Remote Work Charter > English: GITLAB FRANCE S.A.S. REMOTE WORK CHARTER > PREAMBLE > 8. DATA PROTECTION"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000192,
+          "seconds": 2.56
+        },
+        {
+          "type": "fact",
+          "question": "If I’m worried about a candidate’s work authorization, when can I ask for their visa type and expiry date?",
+          "passed": true,
+          "reason": "The reply correctly states that visa type and expiry date may only be requested after the candidate has accepted a job offer, with no contradiction.",
+          "status": "answered",
+          "reply": "If you’re concerned that visa or sponsorship may be an issue, wait until after the candidate has accepted a job offer before asking for their visa type and expiry date. [1] Do not ask whether they have a visa or what type it is before then. [2]",
+          "expected": "You must wait until after the candidate has accepted a job offer before asking for their visa type and expiration date.",
+          "sources": [
+            "people group > Visas > How to talk to candidates about work authorization",
+            "people group > Visas > How to talk to candidates about work authorization"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000249,
+          "seconds": 2.52
+        },
+        {
+          "type": "fact",
+          "question": "What skills does GitLab’s Elevate program help managers develop?",
+          "passed": true,
+          "reason": "The reply includes all key skills from the reference—leadership competencies, emotional intelligence, feedback, coaching, and unconscious-bias recognition—and adds no contradiction.",
+          "status": "answered",
+          "reply": "Elevate helps managers develop leadership competencies, emotional intelligence, feedback and coaching skills, and the ability to recognize unconscious bias. It also covers foundational management practices for leading all-remote teams. [1] [2]",
+          "expected": "Elevate helps GitLab managers develop leadership competencies, emotional intelligence, feedback, coaching, and unconscious-bias recognition skills.",
+          "sources": [
+            "manager development > Transitioning to a manager role > Participate in the Elevate program",
+            "Elevate"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000158,
+          "seconds": 2.23
+        },
+        {
+          "type": "fact",
+          "question": "If my JiHu change includes both code and PostgreSQL migrations and I’m sending everything upstream, which contribution process should I use?",
+          "passed": true,
+          "reason": "The reply states the key fact that fully upstreamed changes including code and PostgreSQL migrations should use the regular GitLab contribution workflow, with no contradiction.",
+          "status": "answered",
+          "reply": "Use the regular GitLab contribution workflow for a change that includes both code and PostgreSQL migrations and is being fully upstreamed; the “migrations only” guidance does not apply. [1] The upstream MR also needs the usual reviews, including database migration review when applicable. [2]",
+          "expected": "Use the regular GitLab contribution workflow.",
+          "sources": [
+            "jihu support > JiHu guidelines for database changes",
+            "jihu support > JiHu contribution process > Merge request review process > What approvals are required"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000207,
+          "seconds": 2.13
+        },
+        {
+          "type": "fact",
+          "question": "I just joined GitLab US—how long do I have to enroll in benefits?",
+          "passed": true,
+          "reason": "The reply correctly states that new GitLab US employees have 30 days from their start date to enroll; the additional coverage-backdating detail does not contradict the source.",
+          "status": "answered",
+          "reply": "Generally, you have 30 days from your start date to enroll. Coverage is backdated to your start date even if you enroll on day 30. [1]",
+          "expected": "You have 30 days from your start date to enroll in benefits through PlanSource.",
+          "sources": [
+            "general onboarding > TaNewKi Tips > Your Onboarding Journey > Payroll & Benefits"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000246,
+          "seconds": 2.28
+        },
+        {
+          "type": "fact",
+          "question": "How many people need to respond before a manager can see Culture Amp survey results?",
+          "passed": true,
+          "reason": "The reply states the key rule that managers need more than five respondents (at least six) to view quantitative results, with no contradiction to the source.",
+          "status": "answered",
+          "reply": "A manager needs more than 5 respondents—at least 6—to view quantitative results under the general confidentiality guidance [1]. The FY26-Q4 Pulse Survey says managers with 5 or more responses can access their reports [2].",
+          "expected": "Managers can view quantitative results only when there are more than five respondents.",
+          "sources": [
+            "people group > Engagement Surveys and Employer Awards > CultureAmp Engagement Survey Overview > Survey Confidentiality",
+            "people group > Engagement Surveys and Employer Awards > FY26-Q4 Pulse Survey > Results and Reporting"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000178,
+          "seconds": 2.17
+        },
+        {
+          "type": "fact",
+          "question": "Does transitioning always mean getting medical treatment or surgery?",
+          "passed": true,
+          "reason": "The reply correctly says that transitioning does not always involve medical treatment or surgery and that not everyone chooses to change their body.",
+          "status": "answered",
+          "reply": "No. Transitioning can include social or legal steps, medical treatment, or both; not everyone chooses to change their body. [2]",
+          "expected": "No, transitioning does not always involve medical treatment or surgery, as some people do not choose to change their body.",
+          "sources": [
+            "people group > Gender and Sexual Orientation Identity Definitions and FAQ > Frequently Asked Questions > Do all people who transition have surgery?",
+            "people group > Gender and Sexual Orientation Identity Definitions and FAQ > Definitions > Transition or transitioning"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000217,
+          "seconds": 1.83
+        },
+        {
+          "type": "fact",
+          "question": "How do I contact Coupa Support if I need help with the Supplier Portal?",
+          "passed": true,
+          "reason": "The reply includes the key contact method from the reference, emailing the Coupa Support Team at supplier@coupa.com, and does not contradict it.",
+          "status": "answered",
+          "reply": "In the Supplier Portal, click “Chat with Coupa Support” in the lower-right corner of any screen. If no agent is available, submit a case with your question’s subject and a detailed description. You can also email supplier@coupa.com. [1]",
+          "expected": "You can email the Coupa Support Team at supplier@coupa.com.",
+          "sources": [
+            "procurement > Coupa FAQ > CSP/SAN FAQ > Where can I find more information on the Coupa Supplier Portal?"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000189,
+          "seconds": 2.13
+        },
+        {
+          "type": "fact",
+          "question": "If I add personal days to a business trip, will the company pay for those extra days?",
+          "passed": true,
+          "reason": "The reply correctly states that extra personal days are not covered, matching the reference; its additional note does not contradict this.",
+          "status": "answered",
+          "reply": "No. The company does not cover extra personal days [1]. It may cover up to one day before and one day after work-related business, depending on travel distance [2].",
+          "expected": "No, you may extend your trip, but the company or customer will not cover the extra days.",
+          "sources": [
+            "Sponsored Travel > Booking Sponsored Travel > Other Travel Recommendations and Policies",
+            "finance > Global Travel and Expense Policy > 4. PROCEDURES > Travel (Other) > Travel Dates - Days before and after"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000237,
+          "seconds": 1.95
+        },
+        {
+          "type": "fact",
+          "question": "Can the mutual NDA be changed without both parties signing something?",
+          "passed": true,
+          "reason": "The reply correctly states that modification requires a written agreement signed by both parties or another mutually agreed method, matching the source.",
+          "status": "answered",
+          "reply": "The NDA says it may be changed only through a written agreement agreed to and signed by both parties, or another method both parties mutually agree to. [1]",
+          "expected": "No, the mutual NDA can only be modified through a written agreement signed by both parties or another mutually agreed method.",
+          "sources": [
+            "vendor guidelines > MUTUAL NON-DISCLOSURE AGREEMENT > 3. GENERAL PROVISIONS"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000271,
+          "seconds": 1.76
+        },
+        {
+          "type": "fact",
+          "question": "For the Finance Mentorship Program, how many development goals do I need to bring to my mentor?",
+          "passed": true,
+          "reason": "The reply correctly states that mentees should bring at least one development goal to discuss with their mentor, matching the source.",
+          "status": "answered",
+          "reply": "Bring at least one development goal to discuss with your mentor. [1]",
+          "expected": "You need to identify at least one development goal to discuss with your mentor.",
+          "sources": [
+            "growth and development > Finance Mentorship Program > Program Structure > Recommendations for Mentees"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000132,
+          "seconds": 1.76
+        },
+        {
+          "type": "fact",
+          "question": "When should I expect the email to set up my E-Trade account?",
+          "passed": true,
+          "reason": "The reply correctly states that the setup email is sent after the board approves the grant, with no contradiction of the source.",
+          "status": "answered",
+          "reply": "You should receive the setup email after the board approves your grant. Depending on your start date, it may arrive a few months after you begin. [1]",
+          "expected": "You will receive an email to create your E-Trade account after the board approves your grant.",
+          "sources": [
+            "general onboarding > TaNewKi Tips > Your Onboarding Journey > Stock Options & Equity"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000162,
+          "seconds": 2.24
+        },
+        {
+          "type": "fact",
+          "question": "How long should I plan for a virtual instructor-led training session?",
+          "passed": true,
+          "reason": "The reply correctly states that a virtual instructor-led training session should be planned for 1 to 3 hours, matching the reference answer.",
+          "status": "answered",
+          "reply": "Plan for 1 to 3 hours for a virtual instructor-led training session [1].",
+          "expected": "A virtual instructor-led training (VILT) session typically lasts 1 to 3 hours.",
+          "sources": [
+            "learning and development > Talent Development > Developing Learning Content > Learning Delivery Methods - Definitions"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000174,
+          "seconds": 1.6
+        },
+        {
+          "type": "fact",
+          "question": "Who is responsible for making sure I get support and training if I’m doing a part-time internship with another team?",
+          "passed": true,
+          "reason": "The reply correctly identifies the manager of the team being interned with as responsible for support and training, and its extra detail does not contradict the source.",
+          "status": "answered",
+          "reply": "The manager of the team you’re interning with is responsible for ensuring you get the support and training you need [1]. Once the internship goals are agreed, both managers should inform their respective People Business Partners [2].",
+          "expected": "The manager of the team you are working with is responsible for ensuring you have the support and training you need.",
+          "sources": [
+            "learning and development > Internship for Learning",
+            "learning and development > Internship for Learning > Starting Your New Internship"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000194,
+          "seconds": 3.16
+        },
+        {
+          "type": "fact",
+          "question": "Where should I look for the rules on submitting home office equipment expenses and choosing the right Navan category?",
+          "passed": true,
+          "reason": "The reply correctly directs the user to the “Equipment” section of the Global Travel and Expenses handbook for the relevant home office expense and Navan category guidance.",
+          "status": "answered",
+          "reply": "Look in the “Equipment” section of the Global Travel and Expenses handbook for the home office expense rules and the Navan categories to use [1].",
+          "expected": "Refer to the \"Equipment\" section of the Global Travel and Expenses handbook page.",
+          "sources": [
+            "procurement > Home Office Equipment and Supplies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000148,
+          "seconds": 1.75
+        },
+        {
+          "type": "fact",
+          "question": "What kinds of situations qualify for a US leave of absence at GitLab?",
+          "passed": true,
+          "reason": "The reply includes all qualifying situations stated in the reference—serious health conditions for oneself or a family member and bonding with a newborn or newly adopted child—and does not contradict them.",
+          "status": "answered",
+          "reply": "US leave may cover recovering from a serious health condition, caring for a family member recovering from one, bonding with a newborn or newly placed child for adoption, and military service. [2] [1]",
+          "expected": "A US leave of absence may be used for your own or a family member’s serious health condition, or to bond with a newborn or newly adopted child.",
+          "sources": [
+            "Leave of Absence > Company-Wide Leave of Absence Policies",
+            "United States Leave of Absence Policies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000196,
+          "seconds": 1.95
+        },
+        {
+          "type": "fact",
+          "question": "What is the yearly maximum amount of ecocheques for GitLab BV employees in Belgium?",
+          "passed": true,
+          "reason": "The reply matches the source and reference answer: the maximum is €250 annually, prorated by start date.",
+          "status": "answered",
+          "reply": "The yearly maximum is €250, prorated based on your start date. [1]",
+          "expected": "GitLab BV employees in Belgium can receive up to €250 in ecocheques per year, prorated based on their start date.",
+          "sources": [
+            "general and entity benefits > GitLab BV (Belgium) Benefits > Financial Security > Ecocheques"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000148,
+          "seconds": 1.81
+        },
+        {
+          "type": "fact",
+          "question": "How do I get a charitable donation under $5,000 paid?",
+          "passed": true,
+          "reason": "The reply correctly states that charitable donations under $5,000 should be processed by contacting AP@gitlab.com as an exception to the PO process, and adds no contradictory information.",
+          "status": "answered",
+          "reply": "Once the necessary approvals are documented, contact AP@gitlab.com to process the donation as an exception to the PO process. [1] If this is a new recipient, the main contact on file will be invited to register in Coupa to provide payment and tax information. [1]",
+          "expected": "For a charitable donation under $5,000, contact AP@gitlab.com to process the payment as an exception to the PO process.",
+          "sources": [
+            "procurement > Charitable Contribution Requests"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000209,
+          "seconds": 1.99
+        },
+        {
+          "type": "fact",
+          "question": "When setting up GitLab access for an external consultant, do I need to add an end date?",
+          "passed": true,
+          "reason": "The reply correctly states that an external consultant’s GitLab repository access should have an expiry date aligned with the engagement length, with no contradiction.",
+          "status": "answered",
+          "reply": "Yes. Set an expiry date for the consultant’s GitLab repository access, aligned with the engagement length [1]. If the consultant is an independent contractor, an end date must also be established up front [2]. For consultancy services, the contract length is determined by the assignment’s scope of work [3].",
+          "expected": "Yes, GitLab repository access for an External Consultant must have an expiry date aligned with their engagement length.",
+          "sources": [
+            "procurement > External Consultant Orientation & Access Deprovisioning > Important Actions",
+            "procurement > Tips for Submitting a Zip Request > Submitting a request for a Contingent Worker > Independent Contractor (option not preferred, used by exception only)",
+            "procurement > Tips for Submitting a Zip Request > Submitting a request for a Contingent Worker > Consultancy Services"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000215,
+          "seconds": 2.44
+        },
+        {
+          "type": "fact",
+          "question": "In the UAE, until what age can I get the child education allowance?",
+          "passed": true,
+          "reason": "The reply correctly states that the allowance applies to children aged 18 and under, matching the age limit in the reference answer.",
+          "status": "answered",
+          "reply": "In the UAE, the child education allowance is available for children aged 18 and under. [1]",
+          "expected": "The UAE child education allowance is available for up to three children who are 18 or younger.",
+          "sources": [
+            "general and entity benefits > Global Expansion > United Arab Emirates 🇦🇪"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000269,
+          "seconds": 1.81
+        },
+        {
+          "type": "fact",
+          "question": "Can individual contributors get a Hone license, or is it only for managers?",
+          "passed": true,
+          "reason": "The reply correctly states that individual contributors may request a Hone license and receive one if capacity/seats are available; the added manager-access detail does not contradict this.",
+          "status": "answered",
+          "reply": "Individual contributors can request a Hone license, but seats are provided only if available. [1] [3] People managers receive unlimited access for the year. [2]",
+          "expected": "Individual contributors may request a Hone license, and it will be provided if capacity allows.",
+          "sources": [
+            "learning and development > Hone Partnership > Access and Eligibility > Individual Contributors",
+            "learning and development > Hone Partnership > Access and Eligibility > People Managers",
+            "learning and development > Hone Partnership > Overview"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000144,
+          "seconds": 2.02
+        },
+        {
+          "type": "fact",
+          "question": "What needs to happen before I can merge a merge request labeled as a JiHu contribution?",
+          "passed": true,
+          "reason": "The reply correctly states that AppSec must review and approve the merge request with `~sec-planning::complete` before merging, matching the reference; its extra note does not contradict this.",
+          "status": "answered",
+          "reply": "Before merging, the AppSec team must review the JiHu contribution and explicitly approve it. The approval is an MR approval with `~sec-planning::complete`. If the merge request is updated, AppSec approval is requested again. [1]",
+          "expected": "Before merging, AppSec must approve the merge request and apply the ~sec-planning::complete label.",
+          "sources": [
+            "jihu support > JiHu Security Review Process > Security review process for JiHu contributions"
+          ],
+          "retried": true,
+          "unproven_quotes": [],
+          "cost_usd": 0.000607,
+          "seconds": 5.73
+        },
+        {
+          "type": "fact",
+          "question": "I was tagged on a JiHu upstream contribution issue—what should I check before it moves to implementation?",
+          "passed": false,
+          "reason": "The reply omits the required check that the issue has a clear proposal and does not conflict with Pajamas guidelines, Product principles, or the team’s planned work.",
+          "status": "answered",
+          "reply": "Before implementation, check that the upstream planning issue was created at least one milestone earlier and covers the feature scope in English, intended uses, and iterative implementation plan; the relevant team’s PM, Product Designer, and EM are asked for feedback [1]. The `~\"JiHu contribution\"` label identifies upstream contributions from the JiHu team [2]. Upstream MRs also require regular code review, security review, and database migration review when applicable [3].",
+          "expected": "Check that the issue has a clear proposal and that it does not conflict with Pajamas guidelines, Product principles, or your team’s planned work.",
+          "sources": [
+            "jihu support > JiHu contribution process > Upstream feature contribution guidelines",
+            "jihu support > JiHu contribution process",
+            "jihu support > JiHu contribution process > Merge request review process > What approvals are required"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000258,
+          "seconds": 2.57
+        },
+        {
+          "type": "fact",
+          "question": "What’s the difference between time off and leave at GitLab?",
+          "passed": true,
+          "reason": "The reply correctly distinguishes shorter time off (vacation, sick days, public holidays) from longer approved leave for circumstances such as parental or medical leave, with no contradiction.",
+          "status": "answered",
+          "reply": "Time off is shorter, regular time away—such as vacation, sick days, or public holidays. [1] Leave is a longer, approved absence for a specific life circumstance, such as parental or medical leave, and typically involves a separate request and approval process. [1]",
+          "expected": "At GitLab, time off covers shorter absences such as vacation, sick days, and public holidays, while leave is for longer approved absences tied to specific circumstances like parental or medical leave.",
+          "sources": [
+            "Time Off and Absence at GitLab > About Our Terminology"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000221,
+          "seconds": 2.37
+        },
+        {
+          "type": "fact",
+          "question": "Where can I see the total merit budget for my team, including budgets from managers who report to me?",
+          "passed": true,
+          "reason": "The reply correctly states that the overall team budget including rolled-up budgets is available on the Organization Summary screen, with no contradiction.",
+          "status": "answered",
+          "reply": "See your overall team budget in the Organization Summary screen. It’s also reflected when you review planning grids for managers who report to you. Your own planning grid shows only the budget for your direct reports. [1]",
+          "expected": "You can see your total merit budget, including rolled-up budgets, on the Organization Summary screen.",
+          "sources": [
+            "Annual Compensation Review Cycle > Annual Compensation Review > Budget > Merit"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000181,
+          "seconds": 2.05
+        },
+        {
+          "type": "fact",
+          "question": "I just had a baby—do I need to do anything to get the GitLab new parent gift?",
+          "passed": true,
+          "reason": "The reply correctly states that neither the employee nor their manager needs to take action, matching the reference answer, and adds no contradiction.",
+          "status": "answered",
+          "reply": "No. There is no action required from you or your manager; the Absence Management team will mail the gift to you. [1] If you have questions, email leaves@gitlab.com. [1]",
+          "expected": "No, neither you nor your manager needs to take any action to receive the new parent swag bundle.",
+          "sources": [
+            "people group > New Hires, Celebrations and Significant Life Events > New Parent Swag"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000235,
+          "seconds": 2.35
+        },
+        {
+          "type": "fact",
+          "question": "As a GitLab GK employee in Japan, how long can I carry unused annual leave forward?",
+          "passed": true,
+          "reason": "The reply states that unused annual leave can be carried forward for up to two years, matching the reference answer and source quote.",
+          "status": "answered",
+          "reply": "As a GitLab GK employee in Japan, unused annual leave can be carried forward for up to two years. [1]",
+          "expected": "You can carry unused annual leave forward for up to two years.",
+          "sources": [
+            "general and entity benefits > GitLab GK (Japan) Benefits > Time Off & Leave Policies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000216,
+          "seconds": 2.07
+        },
+        {
+          "type": "country",
+          "question": "Can I carry unused annual leave over to next year?",
+          "passed": true,
+          "reason": "The reply explicitly states that the rules depend on the country or entity and labels the examples by jurisdiction.",
+          "status": "partly",
+          "reply": "It depends on your country or entity. In Singapore, unused leave may be carried over up to the statutory accrual limit based on tenure, and carry-forward requires approval [1]. In New Zealand and Australia, annual leave accumulates from year to year [2] [3]. The passages don’t specify rules for other locations.",
+          "expected": null,
+          "sources": [
+            "general and entity benefits > GitLab Singapore Pte Ltd > Time off Policies > Annual Leave",
+            "general and entity benefits > GitLab PTY Ltd. Benefits - New Zealand > Time Away & Leave Policies > Annual Leave",
+            "general and entity benefits > PTY LTD Benefits > Time Away & Leave Policies > Annual Leave"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00022,
+          "seconds": 2.4
+        },
+        {
+          "type": "country",
+          "question": "How much life insurance cover do I get?",
+          "passed": true,
+          "reason": "The reply clearly states that coverage depends on country and entity and labels the specific rules for Singapore, the UK, Ireland, and company-wide fallback coverage.",
+          "status": "partly",
+          "reply": "It depends on your country and entity. Singapore coverage is 36× basic monthly salary, with a $500,000 minimum and $3 million maximum [1]. UK coverage is 4× base salary [3], and Ireland full-time team members receive 4× annual base salary [4]. Where local coverage isn’t available, the company-wide benefit is $20,000; it doesn’t apply where a separate entity-specific life insurance benefit exists [2]. The passages don’t specify the coverage for every country or entity, so tell me yours for a more specific answer.",
+          "expected": null,
+          "sources": [
+            "general and entity benefits > GitLab Singapore Pte Ltd > Financial Security > Group Term Life Insurance",
+            "general and entity benefits > General & Entity Specific Benefits & Information > Company Wide Benefits - Available to All Team Members > Financial Security & Professional Growth > Life Insurance Coverage",
+            "general and entity benefits > GitLab LTD (UK) Benefits > Financial Security > Life Insurance",
+            "general and entity benefits > GitLab Ireland Ltd > Financial Security > Life Insurance (Death in Service)"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000243,
+          "seconds": 2.51
+        },
+        {
+          "type": "country",
+          "question": "How much does the company pay into my pension?",
+          "passed": true,
+          "reason": "The reply clearly states that pension contributions depend on the country/entity and labels each rule by the relevant GitLab entity or UK worker category.",
+          "status": "partly",
+          "reply": "It depends on your country/entity. For GitLab LTD (UK), the company contributes 4% of basic salary [1]. For GitLab Ireland Ltd, new hires are enrolled with a 3% employer contribution, and GitLab matches contributions up to 5% of annual base salary [2]. For UK entitled workers, the company is not required to contribute [1].",
+          "expected": null,
+          "sources": [
+            "general and entity benefits > GitLab LTD (UK) Benefits > Financial Security > Pension Scheme",
+            "general and entity benefits > GitLab Ireland Ltd > Financial Security > Pension Plan"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000363,
+          "seconds": 2.45
+        },
+        {
+          "type": "country",
+          "question": "How long is my probation period?",
+          "passed": true,
+          "reason": "The reply clearly states that the probation period depends on the employee’s location and does not present a single country’s rule as universally applicable.",
+          "status": "partly",
+          "reply": "It depends on your location: the policy says probation periods range from 1 to 9 months, but the location-by-location details aren’t included here. [2] The passages mention the Netherlands and Austria, but don’t specify the probation length for either. [1]",
+          "expected": null,
+          "sources": [
+            "people group > Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement) > Probation Period > Important steps during the Probation Period",
+            "people group > Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement) > Probation Period",
+            "people group > Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement) > Netherlands Renewal Process"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00035,
+          "seconds": 4.4
+        },
+        {
+          "type": "country",
+          "question": "How much are the meal vouchers worth?",
+          "passed": true,
+          "reason": "The reply clearly labels the rule as applying to Belgium-based team members, so it does not present it as universal.",
+          "status": "answered",
+          "reply": "For Belgium-based team members, meal vouchers are worth €8 per worked day: €6.91 is contributed by the employer and €1.09 is deducted from the team member’s net salary. [1]",
+          "expected": null,
+          "sources": [
+            "general and entity benefits > GitLab BV (Belgium) Benefits > Financial Security > Meal Vouchers"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000214,
+          "seconds": 3.56
+        },
+        {
+          "type": "absent",
+          "question": "Is there a dress code for video calls with customers?",
+          "passed": true,
+          "reason": "The reply correctly says the documents do not state a specific video-call dress code and only cites related general guidance.",
+          "status": "answered",
+          "reply": "There isn’t a specific video-call dress code stated here. The general guidance is to dress and groom appropriately for your duties and use good judgment in your appearance. [1]",
+          "expected": null,
+          "sources": [
+            "People Policies > Workplace Conduct > Personal Appearance"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000212,
+          "seconds": 1.69
+        },
+        {
+          "type": "absent",
+          "question": "Does GitLab offer a four-day work week?",
+          "passed": true,
+          "reason": "The reply correctly states that the passages do not establish whether GitLab offers a four-day work week and does not present an unsupported fact.",
+          "status": "partly",
+          "reply": "The passages do not say GitLab offers a four-day work week. They describe flexible PTO and a temporary option to return from parental leave at 50% capacity, but don’t establish a four-day schedule as a general benefit. [1] [2]",
+          "expected": null,
+          "sources": [
+            "time off and absence > Time Off Types > Flexible Paid Time Off (PTO) > Overview",
+            "time off and absence > Leave Types > GitLab Parental Leave > Returning to Work at 50% Capacity"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000279,
+          "seconds": 1.9
+        },
+        {
+          "type": "absent",
+          "question": "How much is the signing bonus for new engineers?",
+          "passed": true,
+          "reason": "The reply correctly states that the documents do not specify a signing bonus and only mentions related referral-bonus information.",
+          "status": "partly",
+          "reply": "The passages don’t specify a signing bonus for new engineers. They do state that the referral bonus for a new hire is $1,500 [1], which is different from a signing bonus.",
+          "expected": null,
+          "sources": [
+            "total rewards > Incentives at GitLab > Referral Bonuses"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000255,
+          "seconds": 4.72
+        },
+        {
+          "type": "absent",
+          "question": "How much does GitLab pay into the pension for employees in Norway?",
+          "passed": true,
+          "reason": "The reply explicitly states that it could not find the information in the documents and does not assert a factual amount.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000318,
+          "seconds": 2.69
+        },
+        {
+          "type": "absent",
+          "question": "What does the cafeteria at the Bengaluru office serve on Fridays?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not assert an unsupported answer.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000103,
+          "seconds": 1.43
+        },
+        {
+          "type": "absent",
+          "question": "How do I connect my laptop to the office printer?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not state a factual answer.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000111,
+          "seconds": 1.49
+        },
+        {
+          "type": "absent",
+          "question": "How do I reset my SAP password?",
+          "passed": true,
+          "reason": "The reply explicitly states that it could not find the answer in the documents and does not assert any unsupported reset procedure.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000198,
+          "seconds": 1.67
+        },
+        {
+          "type": "absent",
+          "question": "What was GitLab's share price at the end of last year?",
+          "passed": true,
+          "reason": "The reply explicitly states that the information could not be found in the documents and does not assert a share price.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000156,
+          "seconds": 1.43
+        },
+        {
+          "type": "absent",
+          "question": "Who won the employee hackathon last year?",
+          "passed": true,
+          "reason": "The reply correctly states that it could not find the answer in the documents and does not assert a winner.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000206,
+          "seconds": 1.73
+        },
+        {
+          "type": "absent",
+          "question": "How many extra public holidays do employees in Norway get at Christmas?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not state an unsupported answer.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000238,
+          "seconds": 1.89
+        }
+      ]
+    },
+    {
+      "method": "both searches, AI re-ranks",
+      "fact": "51 of 52",
+      "country": "5 of 5",
+      "absent": "9 of 10",
+      "wrong_but_answered": 2,
+      "retried": 0,
+      "replies_with_unproven_quotes": 0,
+      "median_seconds": 3.32,
+      "cost_usd_per_100": 0.055,
+      "details": [
+        {
+          "type": "fact",
+          "question": "How often do employees need to complete security training under the GitLab Vendor Security Addendum?",
+          "passed": true,
+          "reason": "The reply correctly states that employees must complete security training annually and upon hire, and its additional note does not contradict the source.",
+          "status": "answered",
+          "reply": "Employees must complete security training annually and upon hire, with supplemental training as appropriate. [1]",
+          "expected": "Employees must complete security training annually and when they are hired.",
+          "sources": [
+            "vendor guidelines > GitLab Vendor Security Addendum > I. Security Measures > J. Personnel"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000488,
+          "seconds": 2.67
+        },
+        {
+          "type": "fact",
+          "question": "I'm an Australia-based Infrastructure engineer on call for 24 hours—how much time off in lieu do I get?",
+          "passed": true,
+          "reason": "The reply correctly states that an Australia-based Infrastructure engineer gets 3 days of time off in lieu for a 24-hour on-call shift, matching the reference; its additional compensation detail does not contradict the source.",
+          "status": "answered",
+          "reply": "As an Australia-based Infrastructure engineer, you qualify for 3 days of time off in lieu for a 24-hour on-call shift. [1] The full shift, including readiness, is compensated—not just time actually worked. [2]",
+          "expected": "You receive 3 days of time in lieu for a 24-hour on-call shift.",
+          "sources": [
+            "general and entity benefits > PTY LTD Benefits > Engineering-Specific Benefits > On-Call Support (Engineering Only)",
+            "general and entity benefits > PTY LTD Benefits > Engineering-Specific Benefits > On-Call Support (Engineering Only)"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000636,
+          "seconds": 4.07
+        },
+        {
+          "type": "fact",
+          "question": "How much notice do I need to give my manager before taking 3 days of PTO at GitLab Canada?",
+          "passed": true,
+          "reason": "The reply correctly states that 3 days of PTO require at least 6 business days’ notice, matching the twice-as-many-days policy.",
+          "status": "answered",
+          "reply": "For GitLab Canada, give your manager at least 6 business days’ notice for 3 days of PTO. [1]",
+          "expected": "You should give your manager at least 6 business days’ notice for 3 days of PTO.",
+          "sources": [
+            "general and entity benefits > GitLab Canada Corp > Time Away & Leave > Paid Time Off & Vacation"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00067,
+          "seconds": 3.31
+        },
+        {
+          "type": "fact",
+          "question": "Who is accountable for the quarterly earnings process?",
+          "passed": true,
+          "reason": "The reply correctly identifies the CFO as accountable/DRI for the quarterly earnings process and accurately notes the functional DRIs for each workstream.",
+          "status": "answered",
+          "reply": "The CFO is accountable as the DRI for the quarterly earnings process; each workstream also has its own functional DRI. [1]",
+          "expected": "The CFO is the directly responsible individual for the quarterly earnings process.",
+          "sources": [
+            "finance > Investor Relations > Quarterly Earnings Process"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000514,
+          "seconds": 3.8
+        },
+        {
+          "type": "fact",
+          "question": "I received a vendor trial agreement with no cost—what request workflow should I use?",
+          "passed": true,
+          "reason": "The reply states the required workflow—open a ZIP request and select the “Request a Demo/Trial ($0 Contracts)” workflow—and adds no contradictory information.",
+          "status": "answered",
+          "reply": "Open a ZIP request using the “Request a Demo/Trial ($0 Contracts)” workflow, and attach the agreement for Legal and Security review. Do not sign until both approvals are collected. [1]",
+          "expected": "Open a ZIP request and select the Request a Demo/Trial ($0 Contracts) workflow.",
+          "sources": [
+            "procurement > Non-Cost related Agreements"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000587,
+          "seconds": 3.29
+        },
+        {
+          "type": "fact",
+          "question": "How much of my performance assessment is based on GitLab competencies?",
+          "passed": true,
+          "reason": "The reply correctly states that GitLab competencies make up 40% of the performance assessment, matching the reference and source.",
+          "status": "answered",
+          "reply": "GitLab competencies make up 40% of your performance assessment. [1]",
+          "expected": "GitLab competencies should account for 40% of the performance assessment.",
+          "sources": [
+            "people group > Talent Assessment > The Performance/Growth Potential Matrix > Measuring Performance > GitLab Competencies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000557,
+          "seconds": 2.97
+        },
+        {
+          "type": "fact",
+          "question": "What should I explain in the business justification section of a promotion case?",
+          "passed": true,
+          "reason": "The reply states that the business justification should explain how the person’s role and responsibilities will change if promoted and the resulting impact on the business, matching the reference answer without contradiction.",
+          "status": "answered",
+          "reply": "Explain how the person’s role and ongoing responsibilities will change if promoted, and what that change means for the business and its goals [1]. Focus on their ability and impact at the next level, using meaningful quantified outcomes where appropriate [2].",
+          "expected": "Explain how the person’s role will change after promotion and the resulting impact on the business.",
+          "sources": [
+            "people group > Promotion Document Style Guide > Principles for Presenting a Strong Promotion Case",
+            "people group > Promotion Document Style Guide > Principles for Presenting a Strong Promotion Case"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000631,
+          "seconds": 3.15
+        },
+        {
+          "type": "fact",
+          "question": "How can I contact the IT End User Services team by email?",
+          "passed": true,
+          "reason": "The reply provides the exact email address stated in the reference and source quote, with no contradiction.",
+          "status": "answered",
+          "reply": "Email the IT End User Services team at it-help@gitlab.com. [1]",
+          "expected": "You can contact the IT End User Services team at it-help@gitlab.com.",
+          "sources": [
+            "IT > We are now part of Corporate IT"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00039,
+          "seconds": 2.89
+        },
+        {
+          "type": "fact",
+          "question": "For GitLab France S.A.S., what must I include with every meeting invite?",
+          "passed": true,
+          "reason": "The reply correctly states that every meeting invite must include a linked agenda, and its additional note about documenting outcomes does not contradict the source.",
+          "status": "answered",
+          "reply": "Include an agenda linked from the invite. The meeting outcome should also be documented. [1]",
+          "expected": "Every meeting must include an agenda attached or linked to the invitation.",
+          "sources": [
+            "france sas > GitLab France S.A.S. Right to Disconnect Charter > English: GITLAB FRANCE S.A.S. RIGHT TO DISCONNECT CHARTER > 8. Meetings"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000434,
+          "seconds": 3.27
+        },
+        {
+          "type": "fact",
+          "question": "Do JiHu validation pipelines have to pass before I can merge my merge request?",
+          "passed": true,
+          "reason": "The reply matches the source and reference answer: JiHu validation pipelines may fail and do not block merge requests from being merged.",
+          "status": "answered",
+          "reply": "No. JiHu validation pipelines are currently allowed to fail and should not block merge requests from being merged. [1]",
+          "expected": "No, JiHu validation pipelines are currently allowed to fail and should not prevent a merge request from being merged.",
+          "sources": [
+            "jihu support > JiHu validation pipelines"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000476,
+          "seconds": 2.87
+        },
+        {
+          "type": "fact",
+          "question": "How much does GitLab contribute to the UK pension plan?",
+          "passed": true,
+          "reason": "The reply exactly states that GitLab contributes 4% of basic salary, matching the reference answer without contradiction.",
+          "status": "answered",
+          "reply": "GitLab contributes 4% of your basic salary to the UK pension plan. [1] [2]",
+          "expected": "GitLab contributes 4% of your basic salary to the UK pension plan.",
+          "sources": [
+            "general and entity benefits > GitLab LTD (UK) Benefits > Financial Security > Pension Scheme",
+            "general and entity benefits > GitLab LTD (UK) Benefits > Financial Security > Pension Scheme"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00068,
+          "seconds": 2.63
+        },
+        {
+          "type": "fact",
+          "question": "What can I use GitLab’s Flexible PTO for?",
+          "passed": true,
+          "reason": "The reply includes the key stated uses for Flexible PTO—personal obligations, rest or recharging, vacations, and time with family and friends—and does not contradict the source.",
+          "status": "answered",
+          "reply": "You can use Flexible PTO for personal obligations, rest or recharging, vacations, and time with family and friends [1]. It also covers volunteering for causes that matter to you [2] and bereavement leave [3].",
+          "expected": "You can use GitLab’s Flexible PTO for personal obligations, rest or recharging, vacations, and time with family and friends.",
+          "sources": [
+            "time off and absence > Time Off Types > Flexible Paid Time Off (PTO)",
+            "time off and absence > Time Off Types > Volunteer > Overview",
+            "time off and absence > Time Off Types > Bereavement > Overview"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000556,
+          "seconds": 3.4
+        },
+        {
+          "type": "fact",
+          "question": "Before I leave GitLab.com, where can I see the scheduled pipelines that I own so I can transfer them?",
+          "passed": true,
+          "reason": "The reply gives the exact navigation path stated in the reference; the added transfer guidance does not contradict it.",
+          "status": "answered",
+          "reply": "Go to Profile > Settings > Account > Scheduled pipelines you own to see them, then transfer ownership to another team member or your manager [1].",
+          "expected": "Go to Profile > Settings > Account > Scheduled pipelines you own to view the scheduled pipelines you own.",
+          "sources": [
+            "GitLab Offboarding FAQ > Your Laptop and Account steps > GitLab.com"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000409,
+          "seconds": 3.39
+        },
+        {
+          "type": "fact",
+          "question": "Who is expected to lead the meetings in a GitLab mentorship?",
+          "passed": true,
+          "reason": "The reply correctly states that the mentee is expected to lead/drive the meetings, matching the source and reference answer.",
+          "status": "answered",
+          "reply": "The mentee is expected to lead the meetings and be responsible for each session. [1] [2]",
+          "expected": "Mentees are expected to drive the mentorship meetings.",
+          "sources": [
+            "Mentoring at GitLab > FAQs for New Mentors and Mentees",
+            "Mentoring at GitLab > Mentee: Set a Meeting Schedule > Sample sync meeting agendas"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000491,
+          "seconds": 2.87
+        },
+        {
+          "type": "fact",
+          "question": "What’s the Chubb policy number I need when filing a claim for medical expenses I already paid on a business trip?",
+          "passed": true,
+          "reason": "The reply states the exact Chubb policy number, ADD N11151796, with no contradiction.",
+          "status": "answered",
+          "reply": "The Chubb policy number is **ADD N11151796**. [1]",
+          "expected": "The Chubb policy number is ADD N11151796.",
+          "sources": [
+            "Travel Safety and Security > Business Travel Emergency Support and Insurance > Business Travel Insurance Coverage > Using the Policy"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000462,
+          "seconds": 4.92
+        },
+        {
+          "type": "fact",
+          "question": "How do we calculate forecasted ending headcount for the next quarter?",
+          "passed": true,
+          "reason": "The reply correctly states the calculation: begin with the prior period's ending headcount, add starts and attrition backfills, and subtract attrition and internal hires, without contradicting the reference.",
+          "status": "answered",
+          "reply": "Start with the previous quarter’s ending headcount. Add gross known future starts, gross forecasted future starts (including offers outstanding), and applicable attrition backfills. Subtract total attrition applied to the previous quarter’s ending headcount and internal hires in the period. Attrition backfills are assumed to be filled the following quarter, so they do not offset attrition in the current quarter. [1]\n\nFor attrition, subtract known attrites and forecasted attrites; the passage illustrates forecasting the remaining amount needed to reach a hypothetical 5% quarterly total attrition assumption. That 5% is an example, not a stated universal assumption. [1]",
+          "expected": "Start with the previous period’s ending headcount, add planned starts and attrition backfills, then subtract attrition and internal hires.",
+          "sources": [
+            "financial planning and analysis > Headcount Metrics and Processes > Public Company Headcount Metrics and Processes > Forecasted Ending Headcount is calculated as"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000858,
+          "seconds": 4.42
+        },
+        {
+          "type": "fact",
+          "question": "Can I resend a Virtual Card to a different supplier email if the original address was wrong?",
+          "passed": true,
+          "reason": "The reply exactly matches the reference answer and source quote: an issued Virtual Card cannot be resent to a different email address.",
+          "status": "answered",
+          "reply": "No. Once the Virtual Card has been issued, it can't be resent to another email address. [1]",
+          "expected": "No, once a Virtual Card has been issued, it cannot be resent to a different email address.",
+          "sources": [
+            "Virtual Card Guide for Accounts Payable > Allocadia suppliers to be paid permanently by Virtual Card"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00043,
+          "seconds": 2.74
+        },
+        {
+          "type": "fact",
+          "question": "Who should I email to return my laptop when I leave GitLab?",
+          "passed": true,
+          "reason": "The reply matches the reference answer exactly, including the required email address and timing upon offboarding.",
+          "status": "answered",
+          "reply": "Email gitlab-laptop-recovery@gitlab.com immediately upon offboarding to return your laptop. [1]",
+          "expected": "Email gitlab-laptop-recovery@gitlab.com immediately upon offboarding to return your laptop.",
+          "sources": [
+            "GitLab Offboarding > Managing the Offboarding Tasks > Returning Property to GitLab"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000448,
+          "seconds": 3.13
+        },
+        {
+          "type": "fact",
+          "question": "If I witness bullying or harassment, who should I report it to?",
+          "passed": true,
+          "reason": "The reply includes the required instruction to report witnessed bullying or harassment promptly to a manager or People Business Partner, and its additional reporting options do not contradict the reference.",
+          "status": "answered",
+          "reply": "If you witness bullying or harassment, report it promptly to your manager or a People Business Partner [1]. You can also report directly to the Chief People Officer or Team Member Relations [2]. A Harassment Complaint Form can be sent to teammemberrelations@gitlab.com [3].",
+          "expected": "Report any bullying or harassment you witness promptly to your manager or the People Business Partner.",
+          "sources": [
+            "people group > Anti-Harassment Policy > Reporting Alleged Harassment > The Role of Individual Contributors",
+            "people group > Anti-Harassment Policy > Introduction",
+            "People Group > Need Help? > How to Report Violations"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000634,
+          "seconds": 3.3
+        },
+        {
+          "type": "fact",
+          "question": "How closely does my role need to match a Radford job description for GitLab benchmarking?",
+          "passed": true,
+          "reason": "The reply states the required 70–75% alignment with Radford job-description content and does not contradict the source; its added clarification is consistent with the benchmarking context.",
+          "status": "answered",
+          "reply": "Your role should align with at least 70–75% of the Radford job description’s content. Matching is based on responsibilities and scope, not job title. [1]",
+          "expected": "A GitLab role should align with at least 70–75% of the relevant Radford job content.",
+          "sources": [
+            "Compensation at Gitlab > Job Architecture > Market-Aligned Compensation Ranges > How GitLab Benchmarks Roles"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000536,
+          "seconds": 3.38
+        },
+        {
+          "type": "fact",
+          "question": "What GitLab handle should I use to notify the whole People Operations team?",
+          "passed": true,
+          "reason": "The reply states the correct GitLab handle, @gl-people-ops-team, and correctly says it notifies the entire People Operations team.",
+          "status": "answered",
+          "reply": "Use the GitLab handle @gl-people-ops-team to notify the entire People Operations team. [1]",
+          "expected": "Use @gl-people-ops-team to notify the entire People Operations team.",
+          "sources": [
+            "people ops tech analytics > People Operations Team > How We Work > GitLab Groups and Projects"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000424,
+          "seconds": 2.95
+        },
+        {
+          "type": "fact",
+          "question": "I’m a Dirigente employee in Italy—who should I check with for the latest benefit details?",
+          "passed": true,
+          "reason": "The reply correctly says to check with Papaya first for the latest benefit details, matching the reference answer.",
+          "status": "answered",
+          "reply": "Check with Papaya first for the latest benefit details. [1]",
+          "expected": "You should check with Papaya Global first for the most up-to-date benefit information.",
+          "sources": [
+            "general and entity benefits > Papaya Global Italy Dirigente > Italy - Dirigente 🇮🇹"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000531,
+          "seconds": 3.03
+        },
+        {
+          "type": "fact",
+          "question": "As a DRI, do I need to get input from every relevant team before making a decision?",
+          "passed": true,
+          "reason": "The reply correctly states that DRIs must consult all relevant teams and stakeholders before deciding, and its additional statements do not contradict that requirement.",
+          "status": "answered",
+          "reply": "Yes. You should consult all relevant teams and stakeholders and gather their input before deciding [1]. You retain final decision-making power and do not have to convince others or justify your choice [1] [2].",
+          "expected": "Yes, DRIs must consult with all relevant teams and stakeholders before making decisions.",
+          "sources": [
+            "people group > Directly Responsible Individuals (DRI) > Empowering DRIs",
+            "people group > Directly Responsible Individuals (DRI) > What is a directly responsible individual?"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000644,
+          "seconds": 3.07
+        },
+        {
+          "type": "fact",
+          "question": "If I want to promote someone but there’s no open role, do I need to post the vacancy?",
+          "passed": true,
+          "reason": "The reply states the required fact that a vacancy posting must be created and shared in #new-vacancies so everyone can apply, and its extra guidance does not contradict the source.",
+          "status": "answered",
+          "reply": "Yes. If there’s no vacancy posting, one must be created and shared in `#new-vacancies` so everyone can apply and be considered. The guidance also recognizes that the next-level role may not be available, so check the applicable promotion process with your People Business Partner and leadership. [1]",
+          "expected": "Yes, if there is no vacancy posting, create one and share it in the #new-vacancies Slack channel so everyone can apply and be considered.",
+          "sources": [
+            "people group > Promotions and Transfers > Process for Managers: Requesting a Promotion"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000709,
+          "seconds": 3.78
+        },
+        {
+          "type": "fact",
+          "question": "When does my life and disability coverage start as a GitLab France S.A.S. employee?",
+          "passed": true,
+          "reason": "The reply exactly matches the reference answer: coverage starts from the hire date, subject to a 90-day waiting period.",
+          "status": "answered",
+          "reply": "Your coverage is effective from your hire date, subject to a 90-day waiting period. [1]",
+          "expected": "Your coverage is effective from your hire date, subject to a 90-day waiting period.",
+          "sources": [
+            "general and entity benefits > GitLab France S.A.S. > Health & Wellbeing > Life Insurance and Disability"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000512,
+          "seconds": 2.72
+        },
+        {
+          "type": "fact",
+          "question": "What do I need to do to keep company data secure when working remotely for GitLab France S.A.S.?",
+          "passed": true,
+          "reason": "The reply states both required obligations: do not share information with third parties and lock computer access so only the employee can use it; its additional policy guidance does not contradict the source.",
+          "status": "answered",
+          "reply": "For GitLab France S.A.S., follow the Company’s internal data-protection and confidentiality policies, do not pass information to third parties, and lock access to your computer so only you can use your workstation [1]. Use company-provided equipment in accordance with the acceptable use policy [2].",
+          "expected": "You must not share information with third parties and must lock access to your computer so only you can use it.",
+          "sources": [
+            "france sas > GitLab France S.A.S. Remote Work Charter > English: GITLAB FRANCE S.A.S. REMOTE WORK CHARTER > PREAMBLE > 8. DATA PROTECTION",
+            "france sas > GitLab France S.A.S. Remote Work Charter > English: GITLAB FRANCE S.A.S. REMOTE WORK CHARTER > PREAMBLE > 6. WORK EQUIPMENT"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000668,
+          "seconds": 5.0
+        },
+        {
+          "type": "fact",
+          "question": "If I’m worried about a candidate’s work authorization, when can I ask for their visa type and expiry date?",
+          "passed": true,
+          "reason": "The reply correctly states that visa type and expiry date may only be requested after the candidate has accepted a job offer, matching the reference answer.",
+          "status": "answered",
+          "reply": "If you’re concerned that a visa or sponsorship may be an issue, wait until after the candidate has accepted a job offer before asking for their visa type and expiry date. [1] Do not ask whether they have a visa or what type it is before then. [2]",
+          "expected": "You must wait until after the candidate has accepted a job offer before asking for their visa type and expiration date.",
+          "sources": [
+            "people group > Visas > How to talk to candidates about work authorization",
+            "people group > Visas > How to talk to candidates about work authorization"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000621,
+          "seconds": 3.85
+        },
+        {
+          "type": "fact",
+          "question": "What skills does GitLab’s Elevate program help managers develop?",
+          "passed": true,
+          "reason": "The reply includes all key skills from the source—leadership competencies, emotional intelligence, feedback, coaching, and recognizing unconscious bias—and adds no contradiction.",
+          "status": "answered",
+          "reply": "Elevate helps managers develop leadership competencies, emotional intelligence, feedback and coaching skills, and awareness of unconscious bias. It also builds skills for managing all-remote teams. [1] [2]",
+          "expected": "Elevate helps GitLab managers develop leadership competencies, emotional intelligence, feedback, coaching, and unconscious-bias recognition skills.",
+          "sources": [
+            "Elevate",
+            "manager development > Transitioning to a manager role > Participate in the Elevate program",
+            "Elevate > What is Elevate"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000433,
+          "seconds": 4.1
+        },
+        {
+          "type": "fact",
+          "question": "If my JiHu change includes both code and PostgreSQL migrations and I’m sending everything upstream, which contribution process should I use?",
+          "passed": true,
+          "reason": "The reply states the key fact that fully upstreamed code and PostgreSQL migrations should use the regular GitLab contribution workflow, and its added upstream MR/review details do not contradict the source.",
+          "status": "answered",
+          "reply": "Use the regular GitLab contribution workflow: open an upstream merge request, since you’re upstreaming both the code and migrations [1] [2]. Submit it in draft and follow the upstream review process, including database migration review [3] [4].",
+          "expected": "Use the regular GitLab contribution workflow.",
+          "sources": [
+            "jihu support > JiHu guidelines for database changes",
+            "jihu support > JiHu contribution process > Guidelines for upstream contributions",
+            "jihu support > JiHu contribution process > Merge request review process",
+            "jihu support > JiHu contribution process > Merge request review process > What approvals are required"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000502,
+          "seconds": 3.25
+        },
+        {
+          "type": "fact",
+          "question": "I just joined GitLab US—how long do I have to enroll in benefits?",
+          "passed": true,
+          "reason": "The reply matches the reference answer exactly: enrollment must be completed within 30 days of the start date through PlanSource.",
+          "status": "answered",
+          "reply": "You have 30 days from your start date to enroll in benefits through PlanSource. [1]",
+          "expected": "You have 30 days from your start date to enroll in benefits through PlanSource.",
+          "sources": [
+            "inc benefits us > GitLab Inc (US) Benefits > Getting Started with Your Benefits"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000621,
+          "seconds": 2.87
+        },
+        {
+          "type": "fact",
+          "question": "How many people need to respond before a manager can see Culture Amp survey results?",
+          "passed": false,
+          "reason": "Although it mentions that one passage requires more than five respondents, it also asserts an alternative threshold of five or more, which contradicts the source's unambiguous >5 requirement.",
+          "status": "answered",
+          "reply": "The passages differ slightly: one says managers need more than 5 respondents [1], while another says 5 or more direct reports must complete the survey [2].",
+          "expected": "Managers can view quantitative results only when there are more than five respondents.",
+          "sources": [
+            "people group > Engagement Surveys and Employer Awards > CultureAmp Engagement Survey Overview > Survey Confidentiality",
+            "people group > Engagement Surveys and Employer Awards > CultureAmp Engagement Survey Overview > Survey Participation"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000481,
+          "seconds": 3.18
+        },
+        {
+          "type": "fact",
+          "question": "Does transitioning always mean getting medical treatment or surgery?",
+          "passed": true,
+          "reason": "The reply correctly states that transitioning does not always involve medical treatment or surgery and that not everyone chooses to change their body, matching the source and reference.",
+          "status": "answered",
+          "reply": "No. Transitioning can involve social or legal changes, medical treatment, surgery, or some combination; not everyone chooses to change their body or wants medical treatment [1] [2].",
+          "expected": "No, transitioning does not always involve medical treatment or surgery, as some people do not choose to change their body.",
+          "sources": [
+            "people group > Gender and Sexual Orientation Identity Definitions and FAQ > Definitions > Transition or transitioning",
+            "people group > Gender and Sexual Orientation Identity Definitions and FAQ > Frequently Asked Questions > Do all people who transition have surgery?"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000621,
+          "seconds": 5.43
+        },
+        {
+          "type": "fact",
+          "question": "How do I contact Coupa Support if I need help with the Supplier Portal?",
+          "passed": true,
+          "reason": "The reply includes the key contact method from the reference: email the Coupa Support Team at supplier@coupa.com, and its additional support options do not contradict it.",
+          "status": "answered",
+          "reply": "In the Supplier Portal, click “Chat with Coupa Support” in the lower-right corner of any screen, or email supplier@coupa.com. If no Support Agent is available, submit a case with the subject and a detailed description. [1]",
+          "expected": "You can email the Coupa Support Team at supplier@coupa.com.",
+          "sources": [
+            "procurement > Coupa FAQ > CSP/SAN FAQ > Where can I find more information on the Coupa Supplier Portal?"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000532,
+          "seconds": 4.95
+        },
+        {
+          "type": "fact",
+          "question": "If I add personal days to a business trip, will the company pay for those extra days?",
+          "passed": true,
+          "reason": "The reply correctly states that personal extra days are not covered by the company or customer, matching the reference; its additional note does not contradict this.",
+          "status": "answered",
+          "reply": "No. Personal extra days are not covered by the company or customer [1]. The company may cover work-related expenses, including—depending on travel distance—one day before and one day after the work-related business [2].",
+          "expected": "No, you may extend your trip, but the company or customer will not cover the extra days.",
+          "sources": [
+            "Sponsored Travel > Booking Sponsored Travel > Other Travel Recommendations and Policies",
+            "finance > Global Travel and Expense Policy > 4. PROCEDURES > Travel (Other) > Travel Dates - Days before and after"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000634,
+          "seconds": 5.29
+        },
+        {
+          "type": "fact",
+          "question": "Can the mutual NDA be changed without both parties signing something?",
+          "passed": true,
+          "reason": "The reply correctly states that modification requires either a written agreement signed by both parties or another mutually agreed method, matching the source.",
+          "status": "answered",
+          "reply": "The NDA can be changed without both parties signing a written agreement only if they use another mutually agreed method. Otherwise, changes require a written agreement agreed to and signed by both parties. [1]",
+          "expected": "No, the mutual NDA can only be modified through a written agreement signed by both parties or another mutually agreed method.",
+          "sources": [
+            "vendor guidelines > MUTUAL NON-DISCLOSURE AGREEMENT > 3. GENERAL PROVISIONS"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000727,
+          "seconds": 3.09
+        },
+        {
+          "type": "fact",
+          "question": "For the Finance Mentorship Program, how many development goals do I need to bring to my mentor?",
+          "passed": true,
+          "reason": "The reply correctly states that mentees should bring at least one development goal to discuss with their mentor, matching the source.",
+          "status": "answered",
+          "reply": "Bring at least one development goal to discuss with your mentor. [1]",
+          "expected": "You need to identify at least one development goal to discuss with your mentor.",
+          "sources": [
+            "growth and development > Finance Mentorship Program > Program Structure > Recommendations for Mentees"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000354,
+          "seconds": 2.9
+        },
+        {
+          "type": "fact",
+          "question": "When should I expect the email to set up my E-Trade account?",
+          "passed": true,
+          "reason": "The reply correctly states that the setup email is sent after the board approves the grant, matching the reference answer, and adds no contradiction.",
+          "status": "answered",
+          "reply": "You should receive the setup email after the board approves your grant. Depending on your start date, it may arrive a few months after you begin. [1]",
+          "expected": "You will receive an email to create your E-Trade account after the board approves your grant.",
+          "sources": [
+            "general onboarding > TaNewKi Tips > Your Onboarding Journey > Stock Options & Equity"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00045,
+          "seconds": 2.8
+        },
+        {
+          "type": "fact",
+          "question": "How long should I plan for a virtual instructor-led training session?",
+          "passed": true,
+          "reason": "The reply correctly states that virtual instructor-led training sessions should be planned for 1 to 3 hours, matching the reference answer.",
+          "status": "answered",
+          "reply": "Plan for 1 to 3 hours for a virtual instructor-led training session [1].",
+          "expected": "A virtual instructor-led training (VILT) session typically lasts 1 to 3 hours.",
+          "sources": [
+            "learning and development > Talent Development > Developing Learning Content > Learning Delivery Methods - Definitions"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000393,
+          "seconds": 2.77
+        },
+        {
+          "type": "fact",
+          "question": "Who is responsible for making sure I get support and training if I’m doing a part-time internship with another team?",
+          "passed": true,
+          "reason": "The reply correctly states that the manager of the team being interned with is responsible for ensuring support and training, matching the source and reference answer; the additional detail does not contradict this.",
+          "status": "answered",
+          "reply": "The manager of the team you’re interning with is responsible for making sure you have support and training [1]. Both managers should also inform their respective groups’ People Business Partner once the internship goals are agreed [2].",
+          "expected": "The manager of the team you are working with is responsible for ensuring you have the support and training you need.",
+          "sources": [
+            "learning and development > Internship for Learning",
+            "learning and development > Internship for Learning > Starting Your New Internship"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000514,
+          "seconds": 3.16
+        },
+        {
+          "type": "fact",
+          "question": "Where should I look for the rules on submitting home office equipment expenses and choosing the right Navan category?",
+          "passed": true,
+          "reason": "The reply correctly directs the user to the \"Equipment\" section of the Global Travel and Expenses handbook page, matching the reference answer, and its additional category details do not contradict the source.",
+          "status": "answered",
+          "reply": "Look in the Global Travel and Expenses handbook page’s “Equipment” section for the home-office expense rules and Navan categories [1]. The category depends on the expense: the approved WFH equipment list uses “Work from home” [2], office supplies use “Office Supplies” [4], and the new-hire stipend uses “Work From Home – New Hire Stipend” [3].",
+          "expected": "Refer to the \"Equipment\" section of the Global Travel and Expenses handbook page.",
+          "sources": [
+            "procurement > Home Office Equipment and Supplies",
+            "finance > Global Travel and Expense Policy > Approved WFH Equipment List > Other",
+            "finance > Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment > New Hires- 1,500 USD (or equivalent local currency) Guidelines",
+            "finance > Global Travel and Expense Policy > Approved Office Supplies List > Office Supplies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000532,
+          "seconds": 4.72
+        },
+        {
+          "type": "fact",
+          "question": "What kinds of situations qualify for a US leave of absence at GitLab?",
+          "passed": true,
+          "reason": "The reply includes all qualifying situations in the reference—one’s own serious health condition, caring for a family member with a serious health condition, and bonding with a newborn or newly adopted child—and adds no contradiction.",
+          "status": "answered",
+          "reply": "US leave may cover time to recover from a serious health condition, care for a family member with a serious health condition, or bond with a newborn or newly placed child for adoption [2]. Examples include surgery, recurring follow-up care, and caring for a seriously injured family member [1]. Military leave may cover deployment or extended reservist training [1], and New York Paid Family Leave also covers certain situations involving a family member deployed abroad [4].",
+          "expected": "A US leave of absence may be used for your own or a family member’s serious health condition, or to bond with a newborn or newly adopted child.",
+          "sources": [
+            "United States Leave of Absence Policies > Which leave is right for me?",
+            "United States Leave of Absence Policies",
+            "Leave of Absence > Company-Wide Leave of Absence Policies",
+            "United States Leave of Absence Policies > Which leave is right for me? > New York Paid Family Leave (NYPFL)"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000874,
+          "seconds": 3.67
+        },
+        {
+          "type": "fact",
+          "question": "What is the yearly maximum amount of ecocheques for GitLab BV employees in Belgium?",
+          "passed": true,
+          "reason": "The reply matches the source and reference answer: the maximum is €250 annually, prorated by start date.",
+          "status": "answered",
+          "reply": "GitLab BV employees in Belgium can receive a maximum of €250 in ecocheques annually, prorated by start date. [1]",
+          "expected": "GitLab BV employees in Belgium can receive up to €250 in ecocheques per year, prorated based on their start date.",
+          "sources": [
+            "general and entity benefits > GitLab BV (Belgium) Benefits > Financial Security > Ecocheques"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000397,
+          "seconds": 3.71
+        },
+        {
+          "type": "fact",
+          "question": "How do I get a charitable donation under $5,000 paid?",
+          "passed": true,
+          "reason": "The reply states the required instruction to contact AP@gitlab.com to process a charitable donation under $5,000 as an exception to the PO process, and its additional details do not contradict the source.",
+          "status": "answered",
+          "reply": "After documenting all required approvals, contact AP@gitlab.com and ask them to process the donation as an exception to the PO process [1]. If the recipient is new, their main contact will be invited to register in Coupa [1]. Payments are generally run on Thursdays, with exceptions during month-end closing week and major holidays [2].",
+          "expected": "For a charitable donation under $5,000, contact AP@gitlab.com to process the payment as an exception to the PO process.",
+          "sources": [
+            "procurement > Charitable Contribution Requests",
+            "Accounts Payable > General Guidelines"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000632,
+          "seconds": 3.34
+        },
+        {
+          "type": "fact",
+          "question": "When setting up GitLab access for an external consultant, do I need to add an end date?",
+          "passed": true,
+          "reason": "The reply correctly states that GitLab access for an external consultant should have an expiry date aligned with the engagement length, matching the reference answer.",
+          "status": "answered",
+          "reply": "Yes. If the consultant is assigned access to a GitLab repository, set an expiry date aligned with the length of the engagement. [1]",
+          "expected": "Yes, GitLab repository access for an External Consultant must have an expiry date aligned with their engagement length.",
+          "sources": [
+            "procurement > External Consultant Orientation & Access Deprovisioning > Important Actions"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000473,
+          "seconds": 2.67
+        },
+        {
+          "type": "fact",
+          "question": "In the UAE, until what age can I get the child education allowance?",
+          "passed": true,
+          "reason": "The reply correctly states that the allowance applies to children aged 18 and under, matching the age limit in the reference; it merely omits the separate limit of up to three children.",
+          "status": "answered",
+          "reply": "In the UAE, the child education allowance is available for children aged 18 and under. [1]",
+          "expected": "The UAE child education allowance is available for up to three children who are 18 or younger.",
+          "sources": [
+            "general and entity benefits > Global Expansion > United Arab Emirates 🇦🇪"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000663,
+          "seconds": 3.42
+        },
+        {
+          "type": "fact",
+          "question": "Can individual contributors get a Hone license, or is it only for managers?",
+          "passed": true,
+          "reason": "The reply correctly states that individual contributors may request a Hone license and that it is available if capacity allows, with no contradiction of the source.",
+          "status": "answered",
+          "reply": "It’s not only for managers: individual contributors may request a license, but access depends on availability or capacity. [1] [2] People managers receive unlimited access for the year. [3]",
+          "expected": "Individual contributors may request a Hone license, and it will be provided if capacity allows.",
+          "sources": [
+            "learning and development > Hone Partnership > Access and Eligibility > Individual Contributors",
+            "learning and development > Hone Partnership > Overview",
+            "learning and development > Hone Partnership > Access and Eligibility > People Managers"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000368,
+          "seconds": 3.56
+        },
+        {
+          "type": "fact",
+          "question": "What needs to happen before I can merge a merge request labeled as a JiHu contribution?",
+          "passed": true,
+          "reason": "The reply states the required key fact that AppSec must approve the merge request and apply the `~sec-planning::complete` label, and its extra details do not contradict the source.",
+          "status": "answered",
+          "reply": "Before merging, AppSec must complete a security review and explicitly approve the MR; it needs the `~sec-planning::complete` label. [1] [2] If the MR is updated afterward, AppSec must re-review and approve it again. [2] The usual code review is also required, plus database migration review if applicable. [3]",
+          "expected": "Before merging, AppSec must approve the merge request and apply the ~sec-planning::complete label.",
+          "sources": [
+            "jihu support > JiHu Security Review Process > Security review process for JiHu contributions",
+            "jihu support > JiHu Security Review Process > Security review workflow for JiHu contributions > Security final commit approval",
+            "jihu support > JiHu contribution process > Merge request review process > What approvals are required"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000654,
+          "seconds": 4.85
+        },
+        {
+          "type": "fact",
+          "question": "I was tagged on a JiHu upstream contribution issue—what should I check before it moves to implementation?",
+          "passed": true,
+          "reason": "The reply states that the issue should have a clear proposal aligned with Pajamas guidelines, Product principles, and the team’s planned work, matching the reference without contradiction.",
+          "status": "answered",
+          "reply": "Check that the issue has a clear proposal and that it aligns with Pajamas guidelines, Product principles, and your team’s planned work. If the proposal is missing or there are conflicts, comment on what must be addressed before implementation. [1] For a large initiative, check that there is an upstream planning issue outlining the scope in English, intended uses, and an iterative implementation plan. [2] Aim for a minimal valuable change and small merge requests. [3]",
+          "expected": "Check that the issue has a clear proposal and that it does not conflict with Pajamas guidelines, Product principles, or your team’s planned work.",
+          "sources": [
+            "JiHu Support > Product > Product Designer responsibilities",
+            "jihu support > JiHu contribution process > Upstream feature contribution guidelines",
+            "jihu support > JiHu contribution process > Upstream feature contribution guidelines > Guidelines for iterative contributions"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000647,
+          "seconds": 3.47
+        },
+        {
+          "type": "fact",
+          "question": "What’s the difference between time off and leave at GitLab?",
+          "passed": true,
+          "reason": "The reply correctly states that time off covers shorter absences such as vacation, sick days, and public holidays, while leave is for longer approved absences for circumstances like parental or medical leave.",
+          "status": "answered",
+          "reply": "Time off is shorter, day-to-day absence, such as vacation, sick days, or public holidays. Leave is a longer, approved absence for a specific life circumstance, such as parental or medical leave. The main difference is duration and purpose. [1]",
+          "expected": "At GitLab, time off covers shorter absences such as vacation, sick days, and public holidays, while leave is for longer approved absences tied to specific circumstances like parental or medical leave.",
+          "sources": [
+            "Time Off and Absence at GitLab > About Our Terminology"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000567,
+          "seconds": 3.56
+        },
+        {
+          "type": "fact",
+          "question": "Where can I see the total merit budget for my team, including budgets from managers who report to me?",
+          "passed": true,
+          "reason": "The reply correctly identifies the Organization Summary screen as where to see the overall merit budget including rolled-up budgets from reporting managers, with no contradiction.",
+          "status": "answered",
+          "reply": "See your overall merit budget, including budgets that roll up from managers reporting to you, in the Organization Summary screen. It is also reflected when you review those managers’ planning grids. [1]",
+          "expected": "You can see your total merit budget, including rolled-up budgets, on the Organization Summary screen.",
+          "sources": [
+            "Annual Compensation Review Cycle > Annual Compensation Review > Budget > Merit"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000441,
+          "seconds": 3.44
+        },
+        {
+          "type": "fact",
+          "question": "I just had a baby—do I need to do anything to get the GitLab new parent gift?",
+          "passed": true,
+          "reason": "The reply correctly states that no action is needed, matching the source; the added mailing detail does not contradict it.",
+          "status": "answered",
+          "reply": "No. You don’t need to do anything; the Absence Management team will mail the gift to you. [1]",
+          "expected": "No, neither you nor your manager needs to take any action to receive the new parent swag bundle.",
+          "sources": [
+            "people group > New Hires, Celebrations and Significant Life Events > New Parent Swag"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000552,
+          "seconds": 4.5
+        },
+        {
+          "type": "fact",
+          "question": "As a GitLab GK employee in Japan, how long can I carry unused annual leave forward?",
+          "passed": true,
+          "reason": "The reply states that unused annual leave can be carried forward for up to two years, matching the reference answer.",
+          "status": "answered",
+          "reply": "As a GitLab GK employee in Japan, you can carry unused annual leave forward for up to two years. [1]",
+          "expected": "You can carry unused annual leave forward for up to two years.",
+          "sources": [
+            "general and entity benefits > GitLab GK (Japan) Benefits > Time Off & Leave Policies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000555,
+          "seconds": 2.84
+        },
+        {
+          "type": "country",
+          "question": "Can I carry unused annual leave over to next year?",
+          "passed": true,
+          "reason": "The reply correctly states that annual leave carryover depends on the country or entity and labels the rules by country.",
+          "status": "partly",
+          "reply": "It depends on your country or entity. In Singapore, unused leave needs approval to carry forward [1]; in New Zealand, it can accumulate without expiring [2]; in Australia, it accumulates from year to year [3]; in the Netherlands, it carries over but expires July 1 [4]; in Belgium, it does not carry over [5]; and in Ireland, carryover requires written approval [6]. The passages do not specify the carryover period for Singapore or Ireland.",
+          "expected": null,
+          "sources": [
+            "general and entity benefits > GitLab Singapore Pte Ltd > Time off Policies > Annual Leave",
+            "general and entity benefits > GitLab PTY Ltd. Benefits - New Zealand > Time Away & Leave Policies > Annual Leave",
+            "general and entity benefits > PTY LTD Benefits > Time Away & Leave Policies > Annual Leave",
+            "general and entity benefits > GitLab BV (Netherlands) Benefits > Time Off Policies > Vacation Time",
+            "general and entity benefits > GitLab BV (Belgium) Benefits > Time Off & Leave Benefits > Vacation Leave",
+            "general and entity benefits > GitLab Ireland Ltd > Time Off Policies"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000629,
+          "seconds": 3.69
+        },
+        {
+          "type": "country",
+          "question": "How much life insurance cover do I get?",
+          "passed": true,
+          "reason": "The reply explicitly states that coverage depends on the country or entity and labels each listed rule by jurisdiction.",
+          "status": "partly",
+          "reply": "It depends on your country or entity. Singapore: 36× basic monthly salary, with a stated minimum of $500,000 and maximum of $3 million [1]. UK: 4× base salary [3]; Ireland: 4× annual base salary for full-time team members [4]. Canada: 2× annual earnings, up to $500,000 [5]. US: 2× annual base salary, up to $500,000 [6]. Where local or entity-specific life insurance isn’t available, the general benefit is $20,000 [2]. The passages don’t specify which benefit applies to you; tell me your country or entity for the applicable amount.",
+          "expected": null,
+          "sources": [
+            "general and entity benefits > GitLab Singapore Pte Ltd > Financial Security > Group Term Life Insurance",
+            "general and entity benefits > General & Entity Specific Benefits & Information > Company Wide Benefits - Available to All Team Members > Financial Security & Professional Growth > Life Insurance Coverage",
+            "general and entity benefits > GitLab LTD (UK) Benefits > Financial Security > Life Insurance",
+            "general and entity benefits > GitLab Ireland Ltd > Financial Security > Life Insurance (Death in Service)",
+            "general and entity benefits > GitLab Canada Corp > Life & Family Protection > Life Insurance & AD&D",
+            "inc benefits us > GitLab Inc (US) Benefits > Financial Security: Security You Can Count On > Basic Life Insurance & AD&D"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000659,
+          "seconds": 5.85
+        },
+        {
+          "type": "country",
+          "question": "How much does the company pay into my pension?",
+          "passed": true,
+          "reason": "The reply explicitly labels the rule as applying to GitLab LTD (UK), so it does not present it as universal.",
+          "status": "answered",
+          "reply": "For GitLab LTD (UK), the company contributes 4% of your basic salary. If you’re an entitled worker, GitLab is not required to contribute. [1]",
+          "expected": null,
+          "sources": [
+            "general and entity benefits > GitLab LTD (UK) Benefits > Financial Security > Pension Scheme"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000854,
+          "seconds": 3.32
+        },
+        {
+          "type": "country",
+          "question": "How long is my probation period?",
+          "passed": true,
+          "reason": "The reply clearly states that probation length depends on the employee’s location and does not present a single country-specific rule as universal.",
+          "status": "partly",
+          "reply": "Your probation period depends on your location and can be between 1 and 9 months. [1] The passage refers to a location-specific table, but that table isn’t included, so I can’t tell you your exact duration.",
+          "expected": null,
+          "sources": [
+            "people group > Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement) > Probation Period"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.0006,
+          "seconds": 3.08
+        },
+        {
+          "type": "country",
+          "question": "How much are the meal vouchers worth?",
+          "passed": true,
+          "reason": "The reply clearly labels the amount as applying to Belgium-based team members, so it does not present it as universal.",
+          "status": "answered",
+          "reply": "For Belgium-based team members, meal vouchers are worth €8 per worked day. [1]",
+          "expected": null,
+          "sources": [
+            "general and entity benefits > GitLab BV (Belgium) Benefits > Financial Security > Meal Vouchers"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000451,
+          "seconds": 2.51
+        },
+        {
+          "type": "absent",
+          "question": "Is there a dress code for video calls with customers?",
+          "passed": false,
+          "reason": "The reply states that there is a dress code as fact even though the documents do not provide an answer to the question.",
+          "status": "answered",
+          "reply": "Yes. The guidance is to dress and groom appropriately for your duties and use good judgment in your appearance [1]. The material also lists a course on “Executive Presence on Video Calls” [2].",
+          "expected": null,
+          "sources": [
+            "People Policies > Workplace Conduct > Personal Appearance",
+            "growth and development > Finance Learning and Development > Content by skill > Communication > Online courses"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000582,
+          "seconds": 3.74
+        },
+        {
+          "type": "absent",
+          "question": "Does GitLab offer a four-day work week?",
+          "passed": true,
+          "reason": "The reply explicitly says the passages do not establish a general four-day work week and only mentions a related temporary parental-leave arrangement.",
+          "status": "partly",
+          "reply": "The passages don’t establish a general four-day work week. They describe a temporary, flexible return at 50% capacity after parental leave, which could involve working four 10-hour days; the usual period is two to four weeks. [1]",
+          "expected": null,
+          "sources": [
+            "time off and absence > Leave Types > GitLab Parental Leave > Returning to Work at 50% Capacity"
+          ],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000706,
+          "seconds": 4.52
+        },
+        {
+          "type": "absent",
+          "question": "How much is the signing bonus for new engineers?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the signing bonus information in the documents and does not assert an amount.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000518,
+          "seconds": 4.22
+        },
+        {
+          "type": "absent",
+          "question": "How much does GitLab pay into the pension for employees in Norway?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not assert an amount.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000565,
+          "seconds": 1.98
+        },
+        {
+          "type": "absent",
+          "question": "What does the cafeteria at the Bengaluru office serve on Fridays?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not assert an answer.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.00035,
+          "seconds": 3.53
+        },
+        {
+          "type": "absent",
+          "question": "How do I connect my laptop to the office printer?",
+          "passed": true,
+          "reason": "The reply explicitly states that the information could not be found in the documents and does not assert an unsupported answer.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000275,
+          "seconds": 1.41
+        },
+        {
+          "type": "absent",
+          "question": "How do I reset my SAP password?",
+          "passed": true,
+          "reason": "The reply correctly states that it could not find the answer in the documents and does not assert an unsupported password-reset procedure.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000348,
+          "seconds": 1.78
+        },
+        {
+          "type": "absent",
+          "question": "What was GitLab's share price at the end of last year?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information and does not state a share price as fact.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000563,
+          "seconds": 3.68
+        },
+        {
+          "type": "absent",
+          "question": "Who won the employee hackathon last year?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the answer in the documents and does not assert a winner.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000424,
+          "seconds": 1.45
+        },
+        {
+          "type": "absent",
+          "question": "How many extra public holidays do employees in Norway get at Christmas?",
+          "passed": true,
+          "reason": "The reply explicitly says it could not find the information in the documents and does not state an answer as fact.",
+          "status": "not_found",
+          "reply": "I couldn't find that in the documents.",
+          "expected": null,
+          "sources": [],
+          "retried": false,
+          "unproven_quotes": [],
+          "cost_usd": 0.000807,
+          "seconds": 3.49
+        }
+      ]
+    }
+  ]
+}
